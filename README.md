@@ -70,6 +70,12 @@ Github Action 配置说明
 
 前往 [Releases](../../releases) 页面，下载最新 `cheats‑*.zip`，解压后将金手指文件放到对应金手指目录直接使用。
 
+用户可根据使用的不同金手指工具放置金手指文件到相应目录
+使用麒麟核心kylin core金手指主机目录：/data/Kylin/cheats
+使用洋葱工具箱onion hen金手指主机目录：/data/OnionHEN/cheats
+使用yoncore金手指主机目录：/data/Yncore/cheats
+
+放好文件之后，安装金手指工具pkg与加载金手指插件，在打开游戏时启动媒体栏的金手指工具即可使用金手指。
 
 
 ### 文件说明
@@ -131,6 +137,13 @@ Download cheats zip
 
 Go to [Releases](../../releases), download latest `cheats‑*.zip`. Extract and place files to your cheat folder.
 
+Users can place cheat files into the corresponding directory according to the cheat tool they are using.
+
+Cheat directory for Kylin Core: `/data/Kylin/cheats`
+Cheat directory for OnionHEN: `/data/OnionHEN/cheats`
+Cheat directory for Yoncore: `/data/Yncore/cheats`
+
+Once the files are in place, install the cheat tool PKG and load the cheat plugin. Launch the cheat tool from the media bar when starting a game to enable the cheats.
 
 ### File List
 
