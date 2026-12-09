@@ -1,3 +1,6 @@
+<img width="739" height="436" alt="PS4与PS5金手指自动翻译项目" src="https://github.com/user-attachments/assets/0c97d107-c3e9-44f2-afa6-41817eb0f392" />
+
+
 Welcome to follow Bilibili content creator 谢锡榆 on Bilibili.com
 
 https://space.bilibili.com/3109248
