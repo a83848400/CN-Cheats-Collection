@@ -172,3 +172,79 @@ jobs:
           git remote add cnb_mirror "${MIRROR_URL}"
           git push --mirror --prune cnb_mirror
           echo "✅翻译流程完成，已执行全仓库镜像同步到 cnb.cool"
+
+      # ============【方案 E：同步 GitHub Release 到 CNB Release（唯一新增步骤）】============
+      # 位置：紧跟 Mirror full repo to cnb.cool 之后——此时同名 tag 已随 --mirror 到 CNB，
+      #       且主工作区未被 mirror 的 clone --bare 改动，根目录 zip 仍在。
+      # 三不影响：不 commit、不 push、不动 tag/ref、不碰 release_helper.py 与 mirror 步骤。
+      # 三步：① 固定模板构造标题/正文（零 GitHub API 依赖）
+      #      ② curl 幂等查 CNB Release，不存在则创建
+      #      ③ docker run 官方插件跨平台上传 zip 附件
+      - name: Mirror GitHub Release to CNB Release via OpenAPI
+        if: steps.judge_release.outputs.DO_RELEASE == 1
+        env:
+          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
+          TAG: ${{ steps.judge_release.outputs.TAG }}
+          ZIP_FILENAME: ${{ steps.judge_release.outputs.ZIP_FILENAME }}
+        run: |
+          set -euo pipefail
+
+          CNB_REPO="PS5-xiexiyu/CN-Cheats-Collection"
+          API="https://api.cnb.cool/${CNB_REPO}"
+          RESP_BODY="$(mktemp)"; trap 'rm -f "$RESP_BODY"' EXIT
+          HTTP_CODE=""
+          # api_call <method> <url> [额外 curl 参数...] -> body 写入 $RESP_BODY，状态码写入 $HTTP_CODE
+          api_call() {
+            local m="$1" u="$2"; shift 2
+            HTTP_CODE=$(curl -sS -o "$RESP_BODY" -w '%{http_code}' -X "$m" "$@" "$u")
+          }
+
+          test -s "${ZIP_FILENAME}"
+
+          # ---------- ① 固定模板构造标题/正文（与 release_helper.py 逐字一致）----------
+          # 上游模板的连字符是 U+2011 非断行连字符，用 $'\u2011' 显式构造，
+          # 避免复制时被退化成普通 '-' 导致内容不一致（bash 4.2+，ubuntu-latest 支持）。
+          NBH=$'\u2011'
+          REL_NAME="CN${NBH}Cheats${NBH}Collection ${TAG}"
+          REL_BODY="Auto${NBH}translated cheats from chinese${NBH}build branch
+          README from master branch.
+          Contains translated json/shn/mc4 cheats."
+          echo "[info] name=${REL_NAME}"
+
+          # ---------- ② 幂等：查 CNB 该 tag 的 Release，不存在则创建 ----------
+          api_call GET "${API}/-/releases/tags/${TAG}" -H "Authorization: Bearer ${CNB_TOKEN}"
+          if [ "$HTTP_CODE" = "200" ]; then
+            echo "[skip] CNB 同名 Release 已存在，复用它上传附件"
+          elif [ "$HTTP_CODE" = "404" ]; then
+            PAYLOAD=$(jq -n \
+              --arg tag_name "$TAG" --arg name "$REL_NAME" --arg body "$REL_BODY" \
+              '{tag_name:$tag_name, name:$name, body:$body, make_latest:"true", prerelease:false, draft:false, target_commitish:"master"}')
+            api_call POST "${API}/-/releases" \
+              -H "Authorization: Bearer ${CNB_TOKEN}" \
+              -H "Content-Type: application/json" \
+              --data-binary "$PAYLOAD"
+            if [ "$HTTP_CODE" != "201" ] && [ "$HTTP_CODE" != "200" ]; then
+              echo "[error] 创建 Release 失败(http=$HTTP_CODE): $(cat "$RESP_BODY")"; exit 1
+            fi
+            echo "[ok] CNB Release 已创建: id=$(jq -r '.id' "$RESP_BODY")"
+          else
+            echo "[error] 查询 CNB Release 异常(http=$HTTP_CODE): $(cat "$RESP_BODY")"; exit 1
+          fi
+
+          # ---------- ③ 官方插件跨平台上传附件（免解析 upload_url / verify_url）----------
+          # 前提：同名 tag 与 Release 已存在（步骤 18 mirror + 上面 ② 已保证）。
+          docker run --rm \
+            -e TZ=Asia/Shanghai \
+            -e CNB_TOKEN="${CNB_TOKEN}" \
+            -e CNB_API_ENDPOINT="https://api.cnb.cool" \
+            -e CNB_WEB_ENDPOINT="https://cnb.cool" \
+            -e CNB_REPO_SLUG="${CNB_REPO}" \
+            -e PLUGIN_TAG="${TAG}" \
+            -e PLUGIN_TYPE="UPLOAD" \
+            -e PLUGIN_TTL="0" \
+            -e PLUGIN_ATTACHMENTS="./${ZIP_FILENAME}" \
+            -v "$PWD:$PWD" \
+            -w "$PWD" \
+            cnbcool/attachments:latest
+
+          echo "✅ 已同步 Release ${TAG} 到 CNB（附件 ${ZIP_FILENAME}）"
