@@ -196,7 +196,7 @@ jobs:
           # api_call <method> <url> [额外 curl 参数...] -> body 写入 $RESP_BODY，状态码写入 $HTTP_CODE
           api_call() {
             local m="$1" u="$2"; shift 2
-            HTTP_CODE=$(curl -sS -o "$RESP_BODY" -w '%{http_code}' -X "$m" "$@" "$u")
+            HTTP_CODE=$(curl -sS -o "$RESP_BODY" -w '%{http_code}' -H "Accept: application/json" -X "$m" "$@" "$u")
           }
 
           test -s "${ZIP_FILENAME}"
