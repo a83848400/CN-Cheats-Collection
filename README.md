@@ -71,8 +71,11 @@ Github Action 配置说明
 前往 [Releases](../../releases) 页面，下载最新 `cheats‑*.zip`，解压后将金手指文件放到对应金手指目录直接使用。
 
 用户可根据使用的不同金手指工具放置金手指文件到相应目录
+
 使用麒麟核心kylin core金手指主机目录：/data/Kylin/cheats
+
 使用洋葱工具箱onion hen金手指主机目录：/data/OnionHEN/cheats
+
 使用yoncore金手指主机目录：/data/Yncore/cheats
 
 放好文件之后，安装金手指工具pkg与加载金手指插件，在打开游戏时启动媒体栏的金手指工具即可使用金手指。
