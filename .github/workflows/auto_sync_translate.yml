@@ -245,6 +245,7 @@ jobs:
             -e PLUGIN_ATTACHMENTS="./${ZIP_FILENAME}" \
             -v "$PWD:$PWD" \
             -w "$PWD" \
-            cnbcool/attachments:latest
+            cnbcool/attachments:latest 2>&1 | \
+            sed -E 's/##\[set-output/[set-output]/g'
 
           echo "✅ 已同步 Release ${TAG} 到 CNB（附件 ${ZIP_FILENAME}）"
