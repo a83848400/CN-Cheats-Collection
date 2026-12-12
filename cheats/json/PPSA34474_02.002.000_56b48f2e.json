@@ -1,0 +1,236 @@
+{
+  "name": "eBaseball: PRO 精魄 2026",
+  "id": "PPSA34474",
+  "version": "02.002.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Star Player Ratings 99 (hitter) - created by GenLee937",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA34474 v02.002.000 only. Star Player mode (hitter): the ratings the game recalculates come out as 99 - contact, 电力, 速度, arm, catching, throwing and the fielding position you play. 回合 it on, then do one 训练 session or game. Experience is not changed. The 99s go into the player's ratings.",
+      "description": "PS5 PPSA34474 v02.002.000 only. Star Player mode (hitter): the ratings the game recalculates come out as 99 - contact, 电力, 速度, arm, catching, throwing and the fielding position you play. 回合 it on, then do one 训练 session or game. Experience is not changed. The 99s go into the player's ratings.",
+      "memory": [
+        {
+          "offset": "81827841",
+          "on": "4489E090",
+          "off": "410F4DC4",
+          "expected": "410F4DC4",
+          "absolute": false
+        },
+        {
+          "offset": "81827943",
+          "on": "4489E090",
+          "off": "410F4DC4",
+          "expected": "410F4DC4",
+          "absolute": false
+        },
+        {
+          "offset": "81827A45",
+          "on": "4489E090",
+          "off": "410F4DC4",
+          "expected": "410F4DC4",
+          "absolute": false
+        },
+        {
+          "offset": "81827B47",
+          "on": "4489E090",
+          "off": "410F4DC4",
+          "expected": "410F4DC4",
+          "absolute": false
+        },
+        {
+          "offset": "81827C49",
+          "on": "4489E090",
+          "off": "410F4DC4",
+          "expected": "410F4DC4",
+          "absolute": false
+        },
+        {
+          "offset": "81827D4B",
+          "on": "4489E090",
+          "off": "410F4DC4",
+          "expected": "410F4DC4",
+          "absolute": false
+        },
+        {
+          "offset": "81827E4F",
+          "on": "4489E090",
+          "off": "410F4DC4",
+          "expected": "410F4DC4",
+          "absolute": false
+        },
+        {
+          "offset": "81827F50",
+          "on": "4489E290",
+          "off": "410F4DD4",
+          "expected": "410F4DD4",
+          "absolute": false
+        },
+        {
+          "offset": "8184EAB5",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184EE4E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184EF50",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F056",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F153",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F1A4",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F1F5",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8186086E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "81860A1E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8186162E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8186173E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant 最大 Friendship and Hobby Lv. 10 - created by GenLee937",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA34474 v02.002.000 only. Star mode: any friendship change fills that person's bar to 最大, and an activity done together raises that hobby to Lv. 10. Relationships with non-players go to the top 等级 too. It takes 效果 at your next interaction.",
+      "description": "PS5 PPSA34474 v02.002.000 only. Star mode: any friendship change fills that person's bar to 最大, and an activity done together raises that hobby to Lv. 10. Relationships with non-players go to the top 等级 too. It takes 效果 at your next interaction.",
+      "memory": [
+        {
+          "offset": "81805A45",
+          "on": "90909090",
+          "off": "440F4CF6",
+          "expected": "440F4CF6",
+          "absolute": false
+        },
+        {
+          "offset": "819712A9",
+          "on": "909090",
+          "off": "0F42C8",
+          "expected": "0F42C8",
+          "absolute": false
+        },
+        {
+          "offset": "81971432",
+          "on": "909090",
+          "off": "0F42C8",
+          "expected": "0F42C8",
+          "absolute": false
+        },
+        {
+          "offset": "82E0E000",
+          "on": "8988082A00000FB7880C2A000083F90973190FB7900E2A000083FA10730DC1E10401D1C68408102A00000AE9307A9FFE",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "81805A5A",
+          "on": "E9A185600190",
+          "off": "8988082A0000",
+          "expected": "8988082A0000",
+          "absolute": false
+        },
+        {
+          "offset": "81954C04",
+          "on": "41BCC8000000EB7F90",
+          "off": "4501F44183FD06747E",
+          "expected": "4501F44183FD06747E",
+          "absolute": false
+        },
+        {
+          "offset": "81954B86",
+          "on": "81F901000000",
+          "off": "81F9C9000000",
+          "expected": "81F9C9000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Every Hit Is a 家园 Run - created by GenLee937",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA34474 v02.002.000 only. Every ball hit by a batter you 控制 comes off at 115 mph and 28 degrees with backspin, kept in fair territory. Works from the controller, not a 球员ID. Very soft contact such as bunts is left alone. You still have to make contact. Tested in Star Player mode only.",
+      "description": "PS5 PPSA34474 v02.002.000 only. Every ball hit by a batter you 控制 comes off at 115 mph and 28 degrees with backspin, kept in fair territory. Works from the controller, not a 球员ID. Very soft contact such as bunts is left alone. You still have to make contact. Tested in Star Player mode only.",
+      "memory": [
+        {
+          "offset": "82E0E200",
+          "on": "488B87580400004885C00F84AF000000488B88A03000004885C90F849F0000008B490883F9010F87930000004869C94801000083BC08E0890000040F837E00000081BF6C010000000070420F8C6E000000C7876C01000000003A43C787940100000000E041C787700100000000F041C787980100000000F041C787800100000000803FC7878401000000000000C78788010000000000008B879001000025FFFFFF7F3D00000C4276168B879001000025000000800D00000C42898790010000554889E54156E9CCC1BEFF",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "829FA490",
+          "on": "E96B3D410090",
+          "off": "554889E54156",
+          "expected": "554889E54156",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "GenLee937"
+  ]
+}
