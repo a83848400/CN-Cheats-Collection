@@ -1,0 +1,57 @@
+{
+  "name": "空洞 骑士",
+  "id": "CUSA13285",
+  "version": "01.04",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Unlimited Geos",
+      "type": "checkbox｜复选框",
+      "description": "Geos doesn'恐怖分子 decreasing on buy.",
+      "memory": [
+        {
+          "offset": "817167E9",
+          "on": "909090",
+          "off": "297064"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited 生命",
+      "type": "checkbox｜复选框",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8123D1D8",
+          "on": "909090",
+          "off": "4429F0"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited 结界突破",
+      "type": "checkbox｜复选框",
+      "description": "结界突破 don'恐怖分子 get use by abilities",
+      "memory": [
+        {
+          "offset": "8170D3EC",
+          "on": "909090",
+          "off": "89486C"
+        },
+        {
+          "offset": "8170924C",
+          "on": "9090",
+          "off": "FFC9"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}
