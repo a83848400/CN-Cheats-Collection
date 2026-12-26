@@ -1,0 +1,501 @@
+{
+  "name": "巫师3：狂猎: 狂猎: Complete Edition",
+  "id": "CUSA05725",
+  "version": "04.06",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "TRAINER INFO (read only)｜训练师信息（只读）",
+      "description": "This is my 4.06 port since there were no ports only up to 4.00 for CUSA05725 I want to give full credit to Pharaoh2k because this port was based on what he did along with some cheats he created himself; I only modified it to work with this version of CUSA05725 big thanks for him.. I tested some of the cheats and they were working fine. If you have any problems, leave a comment. I'll be happy to help.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EEFFF",
+          "on": "00",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Master Codes (Must be enabled!)｜主代码（必须启用！）",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF000",
+          "on": "83792003741183792007745383792005746BE987000000833D9300000001750583F8007473833DA100000001750583F8037465833D8F00000001750583F8067462833D7D00000001750583F8097449833D6B00000001754683F80C743BEB3F833D5700000001750583F803742B833D4500000001752883F806741DEB21833D31000000017518813C810000F038740FC704810000F038EB0BC5FA10448104C5FA11048183FB060F85437CC4FEE9407CC4FE0000000000000000000000000000000000000000000000000000000000000000",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1136CEA",
+          "on": "E911833B01",
+          "off": "C5FA110481"
+        },
+        {
+          "offset": "24EF258",
+          "on": "4839F3750C418B04240345C8E92950E3FE41817C2404E80300007D02EBE78B050C000000F765C841030424E90A50E3FE04000000",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "132428B",
+          "on": "E9C8AF1C019090",
+          "off": "418B04240345C8"
+        },
+        {
+          "offset": "24EF2AC",
+          "on": "C5FA10050C00000083BFD801000000E9515CC9FD0000803F",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "184F0A",
+          "on": "E99DA336029090",
+          "off": "83BFD801000000"
+        },
+        {
+          "offset": "24EF3BC",
+          "on": "D90507000000D918E9D70C1EFE0000803F",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "6D009A",
+          "on": "E91DF3E10190",
+          "off": "C7000000803F"
+        }
+      ]
+    },
+    {
+      "name": "--简易击杀",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0B5",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "--无限肾上腺素",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0C5",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "--无限生命",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0B1",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "--马匹无限奔跑",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0BD",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "--无限氧气",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0C1",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "--无限体力",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0CD",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "--马匹恐慌最小",
+      "description": "Enable this together with Reset Horse Fear Bar cheat｜请将此功能与“重置马匹恐惧值”作弊码一起启用",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0B9",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "--无毒性",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0C9",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "No Toxicity From Decoctions 4.06｜煎剂无毒性 4.06",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF0F1",
+          "on": "669C4983FA047406C4C17A110424669DE9D96DE3FE",
+          "off": "000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1325ED9",
+          "on": "E913921C0190",
+          "off": "C4C17A110424"
+        }
+      ]
+    },
+    {
+      "name": "Reset Horse Fear Bar｜重置“对马的恐惧”进度条",
+      "description": "Enable this together with MinHorsePanic cheat｜请与“MinHorsePanic”作弊码一起启用此功能",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF126",
+          "on": "C5FA5845D46681FABCCC751D664181FBF4867408664181FB3487750D0F57C0C4C17A1106E90866E3FEC4C17A1106E9FE65E3FE",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "132574D",
+          "on": "E9D4991C019090909090",
+          "off": "C5FA5845D4C4C17A1106"
+        }
+      ]
+    },
+    {
+      "name": "传送 to 地图 航点",
+      "description": "Must enable 神模式 otherwise the 传送 意志 kill you. 笔记 that teleporting may 破防 some 任务.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF179",
+          "on": "41894C8508890D7C4DCA00418B4C240C41894C850C890D744DCA00C705664DCA0000004842E9882FCCFE",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "24EF1C3",
+          "on": "833D364DCA0000744C538B1D2D4DCA0041899D900100008B1D284DCA0041899D940100008B1D174DCA0041899D980100005BC705014DCA0000000000C705FF4CCA0000000000C705F14CCA0000000000E9CE30FBFDC4C17A11AD90010000C4C17A11B594010000C4C17A118598010000E9AE30FBFD",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "11B211C",
+          "on": "E958D0330190909090909090909090",
+          "off": "41894C8508418B4C240C41894C850C"
+        },
+        {
+          "offset": "4A22CB",
+          "on": "E9F3CE040290909090909090909090909090909090909090909090",
+          "off": "C4C17A11AD90010000C4C17A11B594010000C4C17A118598010000"
+        }
+      ]
+    },
+    {
+      "name": "--经验倍率×1",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF288",
+          "on": "01000000",
+          "off": "01000000"
+        }
+      ]
+    },
+    {
+      "name": "--经验倍率×5",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF288",
+          "on": "05000000",
+          "off": "01000000"
+        }
+      ]
+    },
+    {
+      "name": "--经验倍率×10",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF288",
+          "on": "0A000000",
+          "off": "01000000"
+        }
+      ]
+    },
+    {
+      "name": "--经验倍率×20",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF288",
+          "on": "14000000",
+          "off": "01000000"
+        }
+      ]
+    },
+    {
+      "name": "--经验倍率×50",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF288",
+          "on": "32000000",
+          "off": "01000000"
+        }
+      ]
+    },
+    {
+      "name": "--经验倍率×999",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF288",
+          "on": "E7030000",
+          "off": "01000000"
+        }
+      ]
+    },
+    {
+      "name": "--游戏速度×1",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF2C0",
+          "on": "0000803F",
+          "off": "0000803F"
+        }
+      ]
+    },
+    {
+      "name": "--游戏速度×2",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF2C0",
+          "on": "0000803F",
+          "off": "0000803F"
+        }
+      ]
+    },
+    {
+      "name": "--游戏速度×3",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF2C0",
+          "on": "0000803F",
+          "off": "0000803F"
+        }
+      ]
+    },
+    {
+      "name": "道具无限 4.06 ",
+      "description": "In some rare cases you may not be able to clear a 战利品 when the cheat is enabled. Disable the cheat and clear that specific 战利品.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF2E4",
+          "on": "8B45AC3942040F8D0A5C40FE894204E9025C40FE",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "24EF318",
+          "on": "428B543354669C483D0F0100007509669D29CAE91C363FFE669DE915363FFE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8F4EF4",
+          "on": "E9EBA3BF0190",
+          "off": "8B45AC894204"
+        },
+        {
+          "offset": "8E2945",
+          "on": "E9CEC9C0019090",
+          "off": "428B54335429CA"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Potions｜药水无限",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF357",
+          "on": "C745AC630000008B45AC894204E9115F40FE",
+          "off": "000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8F5274",
+          "on": "E9DEA0BF0190",
+          "off": "8B45AC894204"
+        }
+      ]
+    },
+    {
+      "name": "No Crafting and 炼丹 Requirements",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AEEB4",
+          "on": "31C090",
+          "off": "8B4204"
+        }
+      ]
+    },
+    {
+      "name": "金钱无限 4.06",
+      "description": "Takes 效果 when buying or selling",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF389",
+          "on": "41C7440A543F420F0045036C0A54E9FB153FFE",
+          "off": "00000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8E0992",
+          "on": "E9F2E9C001",
+          "off": "45036C0A54"
+        }
+      ]
+    },
+    {
+      "name": "--行走速度×1",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF3C9",
+          "on": "0000803F",
+          "off": "0000803F"
+        }
+      ]
+    },
+    {
+      "name": "--行走速度×2",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF3C9",
+          "on": "0000803F",
+          "off": "0000803F"
+        }
+      ]
+    },
+    {
+      "name": "--行走速度×3",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF3C9",
+          "on": "0000803F",
+          "off": "0000803F"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Skill 得分",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF3ED",
+          "on": "4839F3750C418B04242B45C8E9644FE3FE41817C240CE80300007D02EBE7B8E7030000E94D4FE3FE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "132435B",
+          "on": "E98DB01C019090",
+          "off": "418B04242B45C8"
+        }
+      ]
+    },
+    {
+      "name": "Durable 武器 And Armor",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF435",
+          "on": "C74419640000C842498B07E9FB6040FE",
+          "off": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "8F5539",
+          "on": "E9F79EBF019090",
+          "off": "89441964498B07"
+        }
+      ]
+    },
+    {
+      "name": "最大 重量 99999",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "24EF465",
+          "on": "4883FB00740CC4817A104CE70CE9172079FE43817CE71000007042740CC4817A104CE70CE9002079FE43C744E70C804FC34743C744E710804FC347E9E91F79FE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "C81487",
+          "on": "E9D9DF86019090",
+          "off": "C4817A104CE70C"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "GhostV",
+    "Pharaoh2k"
+  ]
+}
