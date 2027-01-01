@@ -1,0 +1,268 @@
+{
+  "name": "Legacy of Kain Soul Reaver 1 & 2 Remastered｜《卡因的遗产：灵魂掠夺者》1 & 2 重制版",
+  "id": "PPSA18152",
+  "version": "01.000.004",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Debug 菜单 SR1 & SR2",
+      "description": "Enable it in gameplay. Open/close the developer debug 菜单 with 缩圈 + Square. Also enables the original 飞行/no-clip debug combos.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "204F5C",
+          "absolute": false,
+          "on": "01000000",
+          "off": "00000000",
+          "expected": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - 无限生命",
+      "description": "Soul Reaver 1: 生命 is refilled to 最大 every frame and Raziel takes 不受伤害. 回合 on after the opening in the Underworld.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7FEC2C00",
+          "absolute": false,
+          "on": "48897DF8E817BEF8FF8905C147C501833DC247C50100E9F86EF8FF",
+          "off": "000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE49B08",
+          "absolute": false,
+          "on": "E9F3900700909090909090",
+          "off": "48897DF8833DC5D8CC0100",
+          "expected": "48897DF8833DC5D8CC0100"
+        },
+        {
+          "offset": "7FE40C82",
+          "absolute": false,
+          "on": "90E9CB000000",
+          "off": "0F8ECB000000",
+          "expected": "0F8ECB000000"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - Infinite 塔防 能量",
+      "description": "Soul Reaver 1: 塔防 能量 is set to 最大 every time it is used or picked up.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7FE47508",
+          "absolute": false,
+          "on": "B8FFFF000090909090",
+          "off": "0FB705D9FECC0129C8",
+          "expected": "0FB705D9FECC0129C8"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - 一击必杀",
+      "description": "Soul Reaver 1: any hit takes an enemy's 生命 to 0. Some enemies still need a special kill (impale, sunlight, 水, 火).",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7FDDAFC4",
+          "absolute": false,
+          "on": "31C990909090909090",
+          "off": "0FBF885802000029D1",
+          "expected": "0FBF885802000029D1"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - All Abilities",
+      "description": "Soul Reaver 1: pass through barriers, wall climbing, 原力 投射物, Soul Reaver, swimming and constrict. Abilities you have when you 保存 stay in the 保存.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7FEC2C40",
+          "absolute": false,
+          "on": "488D05F5B909008B0083C85FE9438CF8FF",
+          "off": "0000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE4B88B",
+          "absolute": false,
+          "on": "E9B073070090909090",
+          "off": "488D05AA2D11008B00",
+          "expected": "488D05AA2D11008B00"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - All Glyphs",
+      "description": "Soul Reaver 1: all six glyphs (原力, Stone, Sound, 水, 火, Sunlight) are available in the 塔防 菜单. Not saved; 回合 off to go back to 普通.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7FF5E66C",
+          "absolute": false,
+          "on": "0000FC00",
+          "off": "00000000",
+          "expected": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - 生命最大 等级",
+      "description": "Soul Reaver 1: 生命 等级 set to 最大 (4 upgrades, 500,000 生命 in the material 境界). Stays in your 保存 if you 保存.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7FEC2C80",
+          "absolute": false,
+          "on": "66C7054347C5010400B820A10700C3",
+          "off": "000000000000000000000000000000",
+          "expected": "000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE4EA3A",
+          "absolute": false,
+          "on": "E9414207009090909090",
+          "off": "0FBF058B89CC0183C001",
+          "expected": "0FBF058B89CC0183C001"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - 最大 塔防 能量 Capacity",
+      "description": "Soul Reaver 1: 塔防 能量 capacity set to 最大 (52). Stays in your 保存 if you 保存.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7FEC2CC0",
+          "absolute": false,
+          "on": "66C7052147C50134008B057D49C501E94B6EF8FF",
+          "off": "0000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE49B19",
+          "absolute": false,
+          "on": "E9A291070090",
+          "off": "8B052DDBCC01",
+          "expected": "8B052DDBCC01"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - 无限生命",
+      "description": "Soul Reaver 2: 生命 is refilled to 最大 every frame and Raziel takes 不受伤害.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "860EB000",
+          "absolute": false,
+          "on": "48897DE8E8E7E3F7FF8905E9D71A03488D05AA8F1A00E956AAF6FF",
+          "off": "000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "86055A66",
+          "absolute": false,
+          "on": "E995550900909090909090",
+          "off": "48897DE8488D054FE52300",
+          "expected": "48897DE8488D054FE52300"
+        },
+        {
+          "offset": "8604DB41",
+          "absolute": false,
+          "on": "90E993010000",
+          "off": "0F8E93010000",
+          "expected": "0F8E93010000"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - 一击必杀",
+      "description": "Soul Reaver 2: any hit takes an enemy's 生命 to 0.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "85FF7595",
+          "absolute": false,
+          "on": "31C9909090909090",
+          "off": "8B888C02000029D1",
+          "expected": "8B888C02000029D1"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - All Abilities",
+      "description": "Soul Reaver 2: all special abilities (pass through barriers, wall climbing, 原力, Soul Reaver, swim, constrict). Abilities you have when you 保存 stay in the 保存.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "860EB040",
+          "absolute": false,
+          "on": "488D05ED8C11008B000DBF000000E9A6CBF6FF",
+          "off": "00000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000"
+        },
+        {
+          "offset": "86057BF0",
+          "absolute": false,
+          "on": "E94B34090090909090",
+          "off": "488D053DC11A008B00",
+          "expected": "488D053DC11A008B00"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - All Forged Reavers",
+      "description": "Soul Reaver 2: gives all Reaver forgings (Spectral, Material, Dark, Light, Air, 火, 水, 土, 精魄). This is permanent once enabled until you reload a 保存 from before.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "860EB080",
+          "absolute": false,
+          "on": "0B0881C900FC0700488D05A58C1100E984CBF6FF",
+          "off": "0000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "86057C0F",
+          "absolute": false,
+          "on": "E96C34090090909090",
+          "off": "0B08488D051CC11A00",
+          "expected": "0B08488D051CC11A00"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - 生命最大 等级",
+      "description": "Soul Reaver 2: 生命 等级 set to 最大 (4 upgrades, 500,000 生命 in the material 境界). Stays in your 保存 if you 保存.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "860EB0C0",
+          "absolute": false,
+          "on": "66C7052BD71A030400B820A10700C3",
+          "off": "000000000000000000000000000000",
+          "expected": "000000000000000000000000000000"
+        },
+        {
+          "offset": "8606940A",
+          "absolute": false,
+          "on": "E9B11C08009090909090",
+          "off": "0FBF05E3F3220383C001",
+          "expected": "0FBF05E3F3220383C001"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

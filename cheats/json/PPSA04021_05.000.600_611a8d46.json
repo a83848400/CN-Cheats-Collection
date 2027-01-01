@@ -1,0 +1,2719 @@
+{
+  "name": "巫师3：狂猎: 狂猎 - Remastered",
+  "id": "PPSA04021",
+  "version": "05.000.600",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Master 密码",
+      "description": "Enable first for -- cheats. 回合 those off before disabling this.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F0C0",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        },
+        {
+          "offset": "448F100",
+          "absolute": false,
+          "on": "32626F6C740033656469626C65730033456469626C657300334472696E6B730034416C636F686F6C0034616C636F686F6C00345374726F6E67416C636F686F6C0035616C6368656D795F696E6772656469656E740035416C6368656D79496E6772656469656E7400366372616674696E675F696E6772656469656E7400364372616674696E67496E6772656469656E7400374D75746167656E496E6772656469656E740038576561706F6E526561706169724B6974003841726D6F72526561706169724B69740038776561706F6E5F7265706169725F6B69745F310038776561706F6E5F7265706169725F6B69745F320038776561706F6E5F7265706169725F6B69745F33003861726D6F725F7265706169725F6B69745F31003861726D6F725F7265706169725F6B69745F32003861726D6F725F7265706169725F6B69745F330039757067726164650039557067726164650039576561706F6E55706772616465003941726D6F7255706772616465003A6A756E6B003A4A756E6B003B706574617264003B506574617264003C706F74696F6E003C506F74696F6E003D6D75746167656E5F706F74696F6E003D4D75746167656E0000",
+          "off": "32626F6C740033656469626C65730033456469626C657300334472696E6B730034416C636F686F6C0034616C636F686F6C00345374726F6E67416C636F686F6C0035616C6368656D795F696E6772656469656E740035416C6368656D79496E6772656469656E7400366372616674696E675F696E6772656469656E7400364372616674696E67496E6772656469656E7400374D75746167656E496E6772656469656E740038576561706F6E526561706169724B6974003841726D6F72526561706169724B69740038776561706F6E5F7265706169725F6B69745F310038776561706F6E5F7265706169725F6B69745F320038776561706F6E5F7265706169725F6B69745F33003861726D6F725F7265706169725F6B69745F31003861726D6F725F7265706169725F6B69745F32003861726D6F725F7265706169725F6B69745F330039757067726164650039557067726164650039576561706F6E55706772616465003941726D6F7255706772616465003A6A756E6B003A4A756E6B003B706574617264003B506574617264003C706F74696F6E003C506F74696F6E003D6D75746167656E5F706F74696F6E003D4D75746167656E0000"
+        },
+        {
+          "offset": "448F2F0",
+          "absolute": false,
+          "on": "2C517565737400000000000000000000",
+          "off": "2C517565737400000000000000000000"
+        },
+        {
+          "offset": "448F300",
+          "absolute": false,
+          "on": "804FC347804FC347804FC347804FC347",
+          "off": "804FC347804FC347804FC347804FC347"
+        },
+        {
+          "offset": "30A3400",
+          "absolute": false,
+          "on": "4C8B1599E2BE014D85D274134D8B92C0FE00004D85D274074D8B52084D85D2C3E8DBFFFFFF74164D8B92A00100004D85D2740A4D8B92100100004D85D2C3E8BDFFFFFF74134D8B92900100004D85D274074D8B52084D85D2C39C48833D9EBB3E",
+          "off": "4C8B1599E2BE014D85D274134D8B92C0FE00004D85D274074D8B52084D85D2C3E8DBFFFFFF74164D8B92A00100004D85D2740A4D8B92100100004D85D2C3E8BDFFFFFF74134D8B92900100004D85D274074D8B52084D85D2C39C48833D9EBB3E"
+        },
+        {
+          "offset": "30A3460",
+          "absolute": false,
+          "on": "0100751E833D9DBB3E0100751566833D97BB3E0100750B9DC5FA110481E991A40EFD9D41524153E894FFFFFF0F84950000004C8D5B304D39D37542803D6BBB3E0100740B4183FE017705C5FA5F04814183FE0B77724C8D1D44BB3E0143803C33",
+          "off": "0100751E833D9DBB3E0100751566833D97BB3E0100750B9DC5FA110481E991A40EFD9D41524153E894FFFFFF0F84950000004C8D5B304D39D37542803D6BBB3E0100740B4183FE017705C5FA5F04814183FE0B77724C8D1D44BB3E0143803C33"
+        },
+        {
+          "offset": "30A34C0",
+          "absolute": false,
+          "on": "0074644183FE03745A4183FE0774544183FE08744EC5FA10448104EB4A4183FE017744803D22BB3E0100743BC5FA100C81C5F82EC87630803D0EBB3E01017423C5F25CC0440FB61500BB3E01C4C16A2AD2C5FA59C2C5F25CC0C5F057C9C5FA5F",
+          "off": "0074644183FE03745A4183FE0774544183FE08744EC5FA10448104EB4A4183FE017744803D22BB3E0100743BC5FA100C81C5F82EC87630803D0EBB3E01017423C5F25CC0440FB61500BB3E01C4C16A2AD2C5FA59C2C5F25CC0C5F057C9C5FA5F"
+        },
+        {
+          "offset": "30A3520",
+          "absolute": false,
+          "on": "C1EB04C5F857C0C5FA110481415B415AE9DEA30EFD9C803DD1BA3E01007515803DCABA3E0100750C9DC5FA11448104E9C0A40EFD9D41524153E8C2FEFFFF74254C8D5B304D39D3751C4183FE0277164C8D1D98BA3E0143803C33007408C5FA5F",
+          "off": "C1EB04C5F857C0C5FA110481415B415AE9DEA30EFD9C803DD1BA3E01007515803DCABA3E0100750C9DC5FA11448104E9C0A40EFD9D41524153E8C2FEFFFF74254C8D5B304D39D3751C4183FE0277164C8D1D98BA3E0143803C33007408C5FA5F"
+        },
+        {
+          "offset": "30A3580",
+          "absolute": false,
+          "on": "057BBD3E01C5FA11448104415B415AE980A40EFD",
+          "off": "057BBD3E01C5FA11448104415B415AE980A40EFD"
+        },
+        {
+          "offset": "30A3598",
+          "absolute": false,
+          "on": "9C803D6DBA3E0100753648833D6ABA3E0100752C48833D68BA3E0100752266833D66BA3E01007518803D5FBA3E0100750F9DC5F811490CC5F81101E98DA60EFD9D41524153C5F811490CC5F81101E835FEFFFF74374D8D5E304D39DA752E448B",
+          "off": "9C803D6DBA3E0100753648833D6ABA3E0100752C48833D68BA3E0100752266833D66BA3E01007518803D5FBA3E0100750F9DC5F811490CC5F81101E98DA60EFD9D41524153C5F811490CC5F81101E835FEFFFF74374D8D5E304D39DA752E448B"
+        },
+        {
+          "offset": "30A35F8",
+          "absolute": false,
+          "on": "55CC4183FA1277244C8D1D0DBA3E01803DFFB93E0100750D41803B00750743803C13007407C7410C0000C842415B415AE938A60EFD9C66833DF1B93E010075149D418B4714894108498B470C488901E9CFA776FD9D41524153418B4714440FB6",
+          "off": "55CC4183FA1277244C8D1D0DBA3E01803DFFB93E0100750D41803B00750743803C13007407C7410C0000C842415B415AE938A60EFD9C66833DF1B93E010075149D418B4714894108498B470C488901E9CFA776FD9D41524153418B4714440FB6"
+        },
+        {
+          "offset": "30A3658",
+          "absolute": false,
+          "on": "15CBB93E014585D2740885C07E04410FAFC2894108498B470C488901440FB615ABB93E014585D2740A85C07E06410FAFC28901415B415AE987A776FD4C8B1D2D486F014D85DB7425453B9320180100731C4D8B9B181801004D85DB74104F8B14",
+          "off": "15CBB93E014585D2740885C07E04410FAFC2894108498B470C488901440FB615ABB93E014585D2740A85C07E06410FAFC28901415B415AE987A776FD4C8B1D2D486F014D85DB7425453B9320180100731C4D8B9B181801004D85DB74104F8B14"
+        },
+        {
+          "offset": "30A36B8",
+          "absolute": false,
+          "on": "D34D85D274074D8B124D85D2C34531D2C3E8C6FFFFFF74F541813A43726F7775EC6641817A046E7375E341807A060075DC4D85D2C39C66833D33B93E0100751E48833D32B93E01007514833D31B93E0100750B9D8B018B59FCE998F7A2FD9D41",
+          "off": "D34D85D274074D8B124D85D2C34531D2C3E8C6FFFFFF74F541813A43726F7775EC6641817A046E7375E341807A060075DC4D85D2C39C66833D33B93E0100751E48833D32B93E01007514833D31B93E0100750B9D8B018B59FCE998F7A2FD9D41"
+        },
+        {
+          "offset": "30A3718",
+          "absolute": false,
+          "on": "524153E81EFDFFFF0F84A30000004939FA0F859A000000803DF4B83E010074093951F80F8F96000000803DE1B83E01007416448B51FCE876FFFFFF740B803DCDB83E01007579EB6948833DCAB83E01007509833DC9B83E010074564C8D59A44C",
+          "off": "524153E81EFDFFFF0F84A30000004939FA0F859A000000803DF4B83E010074093951F80F8F96000000803DE1B83E01007416448B51FCE876FFFFFF740B803DCDB83E01007579EB6948833DCAB83E01007509833DC9B83E010074564C8D59A44C"
+        },
+        {
+          "offset": "30A3778",
+          "absolute": false,
+          "on": "8D1582B93E01E87D0300007252EB42CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC8B018B59FC415B415AE9D7F6A2FD41",
+          "off": "8D1582B93E01E87D0300007252EB42CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC8B018B59FC415B415AE9D7F6A2FD41"
+        },
+        {
+          "offset": "30A37D8",
+          "absolute": false,
+          "on": "5B415AE9FFF7A2FD9C803D43B83E0100750D9D4C8B8734010000E946C2A2FD9D415241534C8B8734010000803D21B83E010074515650E82BFCFFFF74464939FA7541448B16E8A7FEFFFF74378B873C0100004D89C34D85DB74298B3685C07423",
+          "off": "5B415AE9FFF7A2FD9C803D43B83E0100750D9D4C8B8734010000E946C2A2FD9D415241534C8B8734010000803D21B83E010074515650E82BFCFFFF74464939FA7541448B16E8A7FEFFFF74378B873C0100004D89C34D85DB74298B3685C07423"
+        },
+        {
+          "offset": "30A3838",
+          "absolute": false,
+          "on": "41397358740B4981C398000000FFC8EBEB41817B54A08601007D0841C74354A0860100585E415B415AE9D7C1A2FD9C803DBEB73E0100750C9D8B4DB04000F6E91B03A4FD9D415241538B4DB0E8B5FBFFFF74234D39F2751E83F9027C1981F9E8",
+          "off": "41397358740B4981C398000000FFC8EBEB41817B54A08601007D0841C74354A0860100585E415B415AE9D7C1A2FD9C803DBEB73E0100750C9D8B4DB04000F6E91B03A4FD9D415241538B4DB0E8B5FBFFFF74234D39F2751E83F9027C1981F9E8"
+        },
+        {
+          "offset": "30A3898",
+          "absolute": false,
+          "on": "0300007F11440FB61587B73E014585D27404410FAFCA4000F6415B415AE9DD02A4FD9C803D6BB73E0100750E9D014708C5FA11470CE9F5623EFE9D41524153803D4FB73E0100742F52518B470831D28B0DDFD7C90185C9741AF7F10FAFC10FB6",
+          "off": "0300007F11440FB61587B73E014585D27404410FAFCA4000F6415B415AE9DD02A4FD9C803D6BB73E0100750E9D014708C5FA11470CE9F5623EFE9D41524153803D4FB73E0100742F52518B470831D28B0DDFD7C90185C9741AF7F10FAFC10FB6"
+        },
+        {
+          "offset": "30A38F8",
+          "absolute": false,
+          "on": "1530B73E01FFCA0FAF15CAD7C90101D0894708595AEB03014708C5FA11470C415B415AE9A7623EFE",
+          "off": "1530B73E01FFCA0FAF15CAD7C90101D0894708595AEB03014708C5FA11470C415B415AE9A7623EFE"
+        },
+        {
+          "offset": "30A3A98",
+          "absolute": false,
+          "on": "9C66833D8DB53E010075119DC5FA2CC14881C498000000E9B9B9A2FD9D41524153C5FA2CC1E87CF9FFFF74244C3B55A0740D803D5DB53E0100741531C0EB11440FB61550B53E014585D27404410FAFC2415B415A4881C498000000E975B9A2FD",
+          "off": "9C66833D8DB53E010075119DC5FA2CC14881C498000000E9B9B9A2FD9D41524153C5FA2CC1E87CF9FFFF74244C3B55A0740D803D5DB53E0100741531C0EB11440FB61550B53E014585D27404410FAFC2415B415A4881C498000000E975B9A2FD"
+        },
+        {
+          "offset": "30A3B00",
+          "absolute": false,
+          "on": "5053515256574C89DB4C89D2B9FEFFFFFF89C883F8FE7506448B535CEB1D83F8FF7506448B5358EB123B432C735B4C8B5B244D85DB7452458B1483FFC14585D274CFE84DFBFFFF74C84989D3410FB60384C074BD49FFC3488D3DA2B43E01803C",
+          "off": "5053515256574C89DB4C89D2B9FEFFFFFF89C883F8FE7506448B535CEB1D83F8FF7506448B5358EB123B432C735B4C8B5B244D85DB7452458B1483FFC14585D274CFE84DFBFFFF74C84989D3410FB60384C074BD49FFC3488D3DA2B43E01803C"
+        },
+        {
+          "offset": "30A3B60",
+          "absolute": false,
+          "on": "070074194C89D64C89DF8A073A06750D48FFC748FFC684C075F0F9EB0D41803B004D8D5B0175F6EBC3F85F5E5A595B58C3",
+          "off": "070074194C89D64C89DF8A073A06750D48FFC748FFC684C075F0F9EB0D41803B004D8D5B0175F6EBC3F85F5E5A595B58C3"
+        },
+        {
+          "offset": "30A3C00",
+          "absolute": false,
+          "on": "48833D2AB43E01007515833D29B43E0100750C8B45C8488D75C0E98653A4FDE81AF8FFFF74ED4939DA75E8448B55C8E860FAFFFF74DD41813A616D6D6F75D441817A045F63757275CA41817A0872656E7475C041807A0C0075B94989FB4C8D15",
+          "off": "48833D2AB43E01007515833D29B43E0100750C8B45C8488D75C0E98653A4FDE81AF8FFFF74ED4939DA75E8448B55C8E860FAFFFF74DD41813A616D6D6F75D441817A045F63757275CA41817A0872656E7475C041807A0C0075B94989FB4C8D15"
+        },
+        {
+          "offset": "30A3C60",
+          "absolute": false,
+          "on": "9CB43E01E897FEFFFF73A88B45C8488D75C0BA010000008945C0E8D1DAA2FD8338020F852A53A4FD8B4DC43B48040F8C2A53A4FDE91953A4FD",
+          "off": "9CB43E01E897FEFFFF73A88B45C8488D75C0BA010000008945C0E8D1DAA2FD8338020F852A53A4FD8B4DC43B48040F8C2A53A4FDE91953A4FD"
+        },
+        {
+          "offset": "30A3D00",
+          "absolute": false,
+          "on": "803D25B33E0100745C488B45084C8D15C5E2A2FD4C39D074184C8D1569F5A2FD4C39D0740C4C8D154801A3FD4C39D07534E808F7FFFF742D4D39F2752883FB017C2381FBE80300007F1B4989CB4C8D159CB53E01E8A7FDFFFF720A0FB605CAB2",
+          "off": "803D25B33E0100745C488B45084C8D15C5E2A2FD4C39D074184C8D1569F5A2FD4C39D0740C4C8D154801A3FD4C39D07534E808F7FFFF742D4D39F2752883FB017C2381FBE80300007F1B4989CB4C8D159CB53E01E8A7FDFFFF720A0FB605CAB2"
+        },
+        {
+          "offset": "30A3D60",
+          "absolute": false,
+          "on": "3E010FAFD8488D0534D9BE01E982E9A2FD",
+          "off": "3E010FAFD8488D0534D9BE01E982E9A2FD"
+        },
+        {
+          "offset": "448F600",
+          "absolute": false,
+          "on": "43616E4372616674536368656D617469630043616E436F6F6B5265636970650000437261667400436F6F6B4974656D000052656D6F76654974656D42794E616D650052656D6F7665556E757365644D75746167656E73436F756E740052656D6F7665556E757365644D75746167656E73436F756E74427949640000476574506F696E74734672656500005370656E64506F696E7473000043616E4C6561726E536B696C6C004D75746174696F6E526573656172636857697468536B696C6C506F696E7473004861735265736F7572636573546F5374617274416E794D75746174696F6E5265736561726368000047657443757272656E74536B696C6C506F696E74730000",
+          "off": "43616E4372616674536368656D617469630043616E436F6F6B5265636970650000437261667400436F6F6B4974656D000052656D6F76654974656D42794E616D650052656D6F7665556E757365644D75746167656E73436F756E740052656D6F7665556E757365644D75746167656E73436F756E74427949640000476574506F696E74734672656500005370656E64506F696E7473000043616E4C6561726E536B696C6C004D75746174696F6E526573656172636857697468536B696C6C506F696E7473004861735265736F7572636573546F5374617274416E794D75746174696F6E5265736561726368000047657443757272656E74536B696C6C506F696E74730000"
+        },
+        {
+          "offset": "30A3930",
+          "absolute": false,
+          "on": "50564D85D2742841803B0074224C89D6418A0349FFC33A06750948FFC684C075EFEB0F84C074E0418A0349FFC3EBF44885E45E58C3",
+          "off": "50564D85D2742841803B0074224C89D6418A0349FFC33A06750948FFC684C075EFEB0F84C074E0418A0349FFC3EBF44885E45E58C3"
+        },
+        {
+          "offset": "30A3980",
+          "absolute": false,
+          "on": "4D85DB74124D8B53184D85D27409458B5210E9FDFCFFFF4531D2C3",
+          "off": "4D85DB74124D8B53184D85D27409458B5210E9FDFCFFFF4531D2C3"
+        },
+        {
+          "offset": "30A39B0",
+          "absolute": false,
+          "on": "803D89B63E0100741B4D89FBE8BFFFFFFF4C8D1D38BC3E01E863FFFFFF7505B80F2700004885DB0F842D13A4FD8903E92613A4FD",
+          "off": "803D89B63E0100741B4D89FBE8BFFFFFFF4C8D1D38BC3E01E863FFFFFF7505B80F2700004885DB0F842D13A4FD8903E92613A4FD"
+        },
+        {
+          "offset": "30A3A00",
+          "absolute": false,
+          "on": "0F95C0803D36B63E010074184D89FBE86CFFFFFF4C8D1DE5BB3E01E810FFFFFF750231C04885DBE9B3AC7DFD",
+          "off": "0F95C0803D36B63E010074184D89FBE86CFFFFFF4C8D1DE5BB3E01E810FFFFFF750231C04885DBE9B3AC7DFD"
+        },
+        {
+          "offset": "30A3D90",
+          "absolute": false,
+          "on": "803DA9B23E01000F8483F0A2FD4D89F9B9040000004D89CBE8D3FBFFFF4C8D1D6DB83E01E877FBFFFF741F4C8D1D6FB83E01E869FBFFFF0F8553F0A2FD4D8B4910FFC975D0E946F0A2FDB001C3",
+          "off": "803DA9B23E01000F8483F0A2FD4D89F9B9040000004D89CBE8D3FBFFFF4C8D1D6DB83E01E877FBFFFF741F4C8D1D6FB83E01E869FBFFFF0F8553F0A2FD4D8B4910FFC975D0E946F0A2FDB001C3"
+        },
+        {
+          "offset": "30A3DF0",
+          "absolute": false,
+          "on": "66833D49B23E010074364C8B5B20458B5310E88DF8FFFF4C8D1D7CB83E01E81DFBFFFF751B4C8B5B204D8B5B284D8B1B458B5B2043807C1D00000F8476B38BFE4585F60F846DB38BFEE9F4B18BFE",
+          "off": "66833D49B23E010074364C8B5B20458B5310E88DF8FFFF4C8D1D7CB83E01E81DFBFFFF751B4C8B5B204D8B5B284D8B1B458B5B2043807C1D00000F8476B38BFE4585F60F846DB38BFEE9F4B18BFE"
+        },
+        {
+          "offset": "30A3E50",
+          "absolute": false,
+          "on": "FFD0488B3366833DE4B13E0100747A4C8B5B20458B5310E828F8FFFF4C8D1D08B83E01E8B8FAFFFF755F4C8B5B204D8B5B284D8B1B458B5B204C035B0841803B007546488B53284885D2743D4989F3E8DCFAFFFFB9630000004C8D1DE7B73E01",
+          "off": "FFD0488B3366833DE4B13E0100747A4C8B5B20458B5310E828F8FFFF4C8D1D08B83E01E8B8FAFFFF755F4C8B5B204D8B5B284D8B1B458B5B204C035B0841803B007546488B53284885D2743D4989F3E8DCFAFFFFB9630000004C8D1DE7B73E01"
+        },
+        {
+          "offset": "30A3EB0",
+          "absolute": false,
+          "on": "E87BFAFFFF741C4C8D1D2FB83E01E86DFAFFFF7514803D75B13E01007505B901000000390A7D02890AE9C8B28BFE",
+          "off": "E87BFAFFFF741C4C8D1D2FB83E01E86DFAFFFF7514803D75B13E01007505B901000000390A7D02890AE9C8B28BFE"
+        },
+        {
+          "offset": "448F720",
+          "absolute": false,
+          "on": "50726F63657373416374696F6E0000496E7465726E616C41646445666665637400000000000000000000000000000000E0FF1F00006430000A000000807044070001810300000000",
+          "off": "50726F63657373416374696F6E0000496E7465726E616C41646445666665637400000000000000000000000000000000E0FF1F00006430000A000000807044070001810300000000"
+        },
+        {
+          "offset": "30A3000",
+          "absolute": false,
+          "on": "803D3CC03E01000F84E30D00004C8B5B20458B5310E87A0600000F84D00D000050515241813A50726F630F84B500000041813A496E74650F859D0100004C8D1DEBC63E01E8E70800000F858B010000E8AC0300000F84800100004C8B5B204D8B",
+          "off": "803D3CC03E01000F84E30D00004C8B5B20458B5310E87A0600000F84D00D000050515241813A50726F630F84B500000041813A496E74650F859D0100004C8D1DEBC63E01E8E70800000F858B010000E8AC0300000F84800100004C8B5B204D8B"
+        },
+        {
+          "offset": "30A3060",
+          "absolute": false,
+          "on": "5B28498B138B4A20410FB64C0D0081F9BF0000000F8760010000488D15CFC63E010FA30A0F8350010000498B53088B4A20498B4C0D004885C90F843B010000488B49084885C90F842E0100004C39D10F84250100004C39167416488B56104885",
+          "off": "5B28498B138B4A20410FB64C0D0081F9BF0000000F8760010000488D15CFC63E010FA30A0F8350010000498B53088B4A20498B4C0D004885C90F843B010000488B49084885C90F842E0100004C39D10F84250100004C39167416488B56104885"
+        },
+        {
+          "offset": "30A30C0",
+          "absolute": false,
+          "on": "D20F84130100004C39120F850A010000488B53284885D20F84F5000000C60201E9ED0000004C8D1D34C63E01E83F0800000F85E30000004181FE200100000F82D60000008038180F85CD000000807845110F85C300000080B8EF000000110F85",
+          "off": "D20F84130100004C39120F850A010000488B53284885D20F84F5000000C60201E9ED0000004C8D1D34C63E01E83F0800000F85E30000004181FE200100000F82D60000008038180F85CD000000807845110F85C300000080B8EF000000110F85"
+        },
+        {
+          "offset": "30A3120",
+          "absolute": false,
+          "on": "B600000080B817010000110F85A9000000488B5046483B90180100000F8598000000E8B90200000F848D0000004C8B5B204D8B5B284D8B1B418B4B20498B4C0D004885C97474488B49084885C9746B488B50464989CBF642242074094C8B5920",
+          "off": "B600000080B817010000110F85A9000000488B5046483B90180100000F8598000000E8B90200000F848D0000004C8B5B204D8B5B284D8B1B418B4B20498B4C0D004885C97474488B49084885C9746B488B50464989CBF642242074094C8B5920"
+        },
+        {
+          "offset": "30A3180",
+          "absolute": false,
+          "on": "4D85DB74558B52204D8B1C134D85DB74494D8B5B084D85DB74404D39D3753B488B90F00000004989CBF642242074094C8B59204D85DB74228B52204D8B1C134D85DB74164D8B5B084D85DB740D4D39D374085A5958E9CCBF8BFE5A5958E90E0C",
+          "off": "4D85DB74558B52204D8B1C134D85DB74494D8B5B084D85DB74404D39D3753B488B90F00000004989CBF642242074094C8B59204D85DB74228B52204D8B1C134D85DB74164D8B5B084D85DB740D4D39D374085A5958E9CCBF8BFE5A5958E90E0C"
+        },
+        {
+          "offset": "30A31E0",
+          "absolute": false,
+          "on": "0000CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "off": "0000CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "18D90E",
+          "absolute": false,
+          "on": "E9465BF102",
+          "off": "C5FA110481"
+        },
+        {
+          "offset": "18DA0E",
+          "absolute": false,
+          "on": "E9225BF10290",
+          "off": "C5FA11448104"
+        },
+        {
+          "offset": "18DC5C",
+          "absolute": false,
+          "on": "E93759F10290909090",
+          "off": "C5F811490CC5F81101"
+        },
+        {
+          "offset": "80DE0D",
+          "absolute": false,
+          "on": "E91B588902909090909090909090",
+          "off": "418B4714894108498B470C488901"
+        },
+        {
+          "offset": "AD2EA9",
+          "absolute": false,
+          "on": "E93F085D02",
+          "off": "8B018B59FC"
+        },
+        {
+          "offset": "ACFA36",
+          "absolute": false,
+          "on": "E9A53D5D029090",
+          "off": "4C8B8734010000"
+        },
+        {
+          "offset": "1489BBF",
+          "absolute": false,
+          "on": "E9F69CC101909090",
+          "off": "014708C5FA11470C"
+        },
+        {
+          "offset": "ACF462",
+          "absolute": false,
+          "on": "E931465D02909090909090",
+          "off": "C5FA2CC14881C498000000"
+        },
+        {
+          "offset": "AE8F9E",
+          "absolute": false,
+          "on": "E95DAC5B029090",
+          "off": "8B45C8488D75C0"
+        },
+        {
+          "offset": "AD26EC",
+          "absolute": false,
+          "on": "E90F165D029090",
+          "off": "488D05ADEF1B04"
+        },
+        {
+          "offset": "AE4D03",
+          "absolute": false,
+          "on": "E9A8EC5B029090",
+          "off": "4885DB74028903"
+        },
+        {
+          "offset": "87E6D9",
+          "absolute": false,
+          "on": "E92253820290",
+          "off": "0F95C04885DB"
+        },
+        {
+          "offset": "AE3FF8",
+          "absolute": false,
+          "on": "E893FD5B02",
+          "off": "E823EEFEFF"
+        },
+        {
+          "offset": "195F029",
+          "absolute": false,
+          "on": "E9D23F7401",
+          "off": "4585F60F84"
+        },
+        {
+          "offset": "195F1A1",
+          "absolute": false,
+          "on": "E9AA4C7401",
+          "off": "FFD0488B33"
+        }
+      ]
+    },
+    {
+      "name": "-----[ PLAYER - Requires MASTER 密码 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "1102",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--神模式",
+      "description": "Prevents 生命 and 灵气 loss and boosts resistances. Scripted deaths may still occur.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F00D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--未命中",
+      "description": "Enemy attacks don'恐怖分子 hurt, 硬直 or knock you down. 回合 off if a quest 需求 you to be hit.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F043",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--无限生命",
+      "description": "Keeps your vitality full.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F000",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--无限耐力",
+      "description": "Keeps your 体力 full.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F002",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite 肾上腺素",
+      "description": "Keeps your 棍势点 full.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F004",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--无毒性",
+      "description": "Keeps your current toxicity at 杰洛.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F003",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--无限呼吸",
+      "description": "Stay underwater without losing air.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F006",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Swimming 体力",
+      "description": "Swim without losing 体力.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F009",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Fully 精力充沛",
+      "description": "Keeps your 精力充沛 meter full when available.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F00B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--活力最大",
+      "description": "Raises your vitality limit on the next stat update.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F00E",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--体力最大",
+      "description": "Raises your 体力 limit on the next stat update.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F010",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--精华无限",
+      "description": "Keeps 灵气 full when available.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F001",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Morale",
+      "description": "Keeps morale full when available.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F005",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--No Panic",
+      "description": "Prevents panic buildup on your character.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F007",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--No 雪花噪点 Panic",
+      "description": "Clears persistent panic on your character.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F008",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ COMBAT - Requires MASTER 密码 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "2003",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--一击必杀",
+      "description": "Any 生命 loss can kill NPCs, including allies. Use one 输出 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--输出 x2",
+      "description": "NPCs, including allies, lose 2 times as much 生命. Use one 输出 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--输出 x5",
+      "description": "NPCs, including allies, lose 5 times as much 生命. Use one 输出 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--输出 x10",
+      "description": "NPCs, including allies, lose 10 times as much 生命. Use one 输出 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "0A｜零A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ RESISTANCES - Requires MASTER 密码 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "2501",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--Maximum All Resistances",
+      "description": "Boosts all existing 输出 resistances.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F014",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--身体 Resistance",
+      "description": "Raises your resistance to 身体.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F015",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--流血 Resistance",
+      "description": "Raises your resistance to 流血.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F016",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--抗毒",
+      "description": "Raises your resistance to poison.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F017",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--火焰抗性",
+      "description": "Raises your resistance to 火.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F018",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Frost Resistance",
+      "description": "Raises your resistance to frost.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F019",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Shock Resistance",
+      "description": "Raises your resistance to shock.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F01A",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--原力 Resistance",
+      "description": "Raises your resistance to 原力.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F01B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Freeze Resistance",
+      "description": "Raises your resistance to freeze.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F01C",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--意志 Resistance",
+      "description": "Raises your resistance to 意志.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F01D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--燃烧 Resistance",
+      "description": "Raises your resistance to 燃烧.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F01E",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Slashing Resistance",
+      "description": "Raises your resistance to slashing.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F01F",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Piercing Resistance",
+      "description": "Raises your resistance to piercing.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F020",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Bludgeoning Resistance",
+      "description": "Raises your resistance to bludgeoning.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F021",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Rending Resistance",
+      "description": "Raises your resistance to rending.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F022",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Elemental Resistance",
+      "description": "Raises your resistance to elemental.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F023",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--燃烧 持续伤害 Resistance",
+      "description": "Raises your resistance to 燃烧 持续伤害.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F024",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Poison 持续伤害 Resistance",
+      "description": "Raises your resistance to poison 持续伤害.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F025",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--流血 持续伤害 Resistance",
+      "description": "Raises your resistance to 流血 持续伤害.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F026",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ PROGRESSION - Requires MASTER 密码 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "F165",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--Quest XP ×2",
+      "description": "Multiplies XP from eligible quest rewards by 2. Use one XP option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest 经验×5",
+      "description": "Multiplies XP from eligible quest rewards by 5. Use one XP option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest 经验×10",
+      "description": "Multiplies XP from eligible quest rewards by 10. Use one XP option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "0A｜零A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest 经验×100",
+      "description": "Multiplies XP from eligible quest rewards by 100. Use one XP option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "64",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite 特性 得分",
+      "description": "Shows 99 特性 得分 that never decrease.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F041",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Free 特性 Purchases",
+      "description": "Buy abilities without spending 得分, even with 无 left. 他 requirements still apply.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F042",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ CROWNS AND 交换 - Requires MASTER 密码 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "39C9",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns x2",
+      "description": "Multiplies Crowns from eligible quest rewards by 2. Use one quest 金钱 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns x5",
+      "description": "Multiplies Crowns from eligible quest rewards by 5. Use one quest 金钱 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns x10",
+      "description": "Multiplies Crowns from eligible quest rewards by 10. Use one quest 金钱 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "0A｜零A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns 十倍",
+      "description": "Multiplies Crowns from eligible quest rewards by 100. Use one quest 金钱 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "64",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--No 金钱 Decrease",
+      "description": "Keep your crowns when spending them.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F029",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Minimum 100,000 Crowns",
+      "description": "Open your 背包 with at least one 王冠 to refill your 金钱.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Free Shopping",
+      "description": "Makes items in 他 inventories free to buy.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02E",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Sell Price x2",
+      "description": "Multiplies the 交换 value of your items by 2. Use one sale price option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02F",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Sell Price x5",
+      "description": "Multiplies the 交换 value of your items by 5. Use one sale price option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02F",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Sell Price x10",
+      "description": "Multiplies the 交换 value of your items by 10. Use one sale price option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02F",
+          "absolute": false,
+          "on": "0A｜零A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ ITEMS - Requires MASTER 密码 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "49DA",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--No 堆叠 Decrease",
+      "description": "Keeps partially used stacks. 回合 off before 交易 or quest 手牌-ins.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02A",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--物品 Gains x2",
+      "description": "Multiplies stackable items you receive by 2. Also affects Crowns and stash withdrawals. Use one 物品 gain option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02C",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--物品 Gains x5",
+      "description": "Multiplies stackable items you receive by 5. Also affects Crowns and stash withdrawals. Use one 物品 gain option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02C",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--物品 Gains x10",
+      "description": "Multiplies stackable items you receive by 10. Also affects Crowns and stash withdrawals. Use one 物品 gain option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02C",
+          "absolute": false,
+          "on": "0A｜零A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Crafting Requires No Components",
+      "description": "Craft 挡位 and brew 炼丹 without any components. Components you own are kept.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F040",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite 弩 Bolts",
+      "description": "Keeps 弩 bolts when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F032",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--无限炸弹",
+      "description": "Keeps bombs when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F03B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--药水无限",
+      "description": "Keeps potions when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F03C",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Decoctions",
+      "description": "Keeps decoctions when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F03D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--食物无限 and Drinks",
+      "description": "Keeps food and drinks when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F033",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Alcohol",
+      "description": "Keeps alcohol when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F034",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite 炼丹 Ingredients",
+      "description": "Keeps 炼丹 ingredients when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F035",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--无限制作 Materials",
+      "description": "Keeps crafting materials when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F036",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Mutagens",
+      "description": "Keeps mutagens when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F037",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Upgrade Stones",
+      "description": "Keeps upgrade stones when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F039",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Repair Kits",
+      "description": "Keeps repair kits when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F038",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--无尽垃圾",
+      "description": "Keeps junk when used. 回合 off before 交易.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F03A",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ TIME - Requires MASTER 密码 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "5C31",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--时间设为午夜",
+      "description": "Holds the clock at 00:00. Disable 冻结时间 first. Use one time of day option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Set Time to Dawn",
+      "description": "Holds the clock at 06:00. Disable 冻结时间 first. Use one time of day option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "07",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--时间设为正午",
+      "description": "Holds the clock at 12:00. Disable 冻结时间 first. Use one time of day option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "0D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--时间设为黄昏",
+      "description": "Holds the clock at 18:00. Disable 冻结时间 first. Use one time of day option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "13",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ PLAYER AND COMBAT ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "64B3",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Auto Heal｜自动回血",
+      "description": "Recover 生命 automatically at low vitality.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D46819",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "自动回血 Threshold 100%",
+      "description": "Start healing below full 生命. Enable 自动回血.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D4684C",
+          "absolute": false,
+          "on": "64000000",
+          "off": "32000000"
+        }
+      ]
+    },
+    {
+      "name": "自动回血 力量 100",
+      "description": "Use the highest healing rate. Enable 自动回血.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D4687C",
+          "absolute": false,
+          "on": "64000000",
+          "off": "32000000"
+        }
+      ]
+    },
+    {
+      "name": "No Air Drain",
+      "description": "Stops air loss while diving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D468A9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Toggle 猎魔人 Senses",
+      "description": "Press once to keep 猎魔人 Senses active.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D468D9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Auto Apply 异刃 Oils",
+      "description": "Automatically applies the right 油 in combat.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D46999",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Manual 剑 Sheathing",
+      "description": "Keep your 剑 drawn after combat.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D469C9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Allow Blocked Skills",
+      "description": "Ignores skill blocks. 他 requirements may still apply.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "18E2EE",
+          "absolute": false,
+          "on": "31C0",
+          "off": "B001"
+        }
+      ]
+    },
+    {
+      "name": "Allow Skill Purchases",
+      "description": "Makes skills available for purchase. 得分 may still be needed.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "800680",
+          "absolute": false,
+          "on": "B001",
+          "off": "31C0"
+        }
+      ]
+    },
+    {
+      "name": "攻击 Protected NPCs",
+      "description": "Allows 取对象 some protected NPCs. Can disrupt 任务.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "677485",
+          "absolute": false,
+          "on": "B00190",
+          "off": "0F9FC0"
+        },
+        {
+          "offset": "67748F",
+          "absolute": false,
+          "on": "B001",
+          "off": "31C0"
+        }
+      ]
+    },
+    {
+      "name": "No Drunk 效果",
+      "description": "Prevents the drunk screen 效果.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "518683",
+          "absolute": false,
+          "on": "9090909090",
+          "off": "E898F81F01"
+        }
+      ]
+    },
+    {
+      "name": "No Cat 视野 效果",
+      "description": "Prevents the Cat 视野 screen 效果.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "517703",
+          "absolute": false,
+          "on": "9090909090",
+          "off": "E8F8092001"
+        }
+      ]
+    },
+    {
+      "name": "-----[ DIFFICULTY ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "F977",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "原力 简单 Difficulty",
+      "description": "Uses 简单 difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80100000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "原力 Medium Difficulty",
+      "description": "Uses medium difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80200000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "原力 困难 Difficulty",
+      "description": "Uses 困难 difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80300000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "原力 极限模式 Difficulty",
+      "description": "Uses 极限模式 difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80400000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "Disable Enemy Upscaling",
+      "description": "Stops enemies from scaling up. Use one upscaling option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "BEE469",
+          "absolute": false,
+          "on": "B0009090909090",
+          "off": "0FB68791090000"
+        }
+      ]
+    },
+    {
+      "name": "原力 Enemy Upscaling",
+      "description": "Scales weaker enemies up to your 等级. Use one upscaling option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "BEE469",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB68791090000"
+        }
+      ]
+    },
+    {
+      "name": "Disable 等级 Balancing",
+      "description": "Disables 等级 balancing for supported encounters. Use one 等级 balancing option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "BEE5F9",
+          "absolute": false,
+          "on": "B0009090909090",
+          "off": "0FB68792090000"
+        }
+      ]
+    },
+    {
+      "name": "Enable 等级 Balancing",
+      "description": "Enables 等级 balancing for supported encounters. Use one 等级 balancing option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "BEE5F9",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB68792090000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ 背包 AND 战利品 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7263",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Infinite 装备 耐用性",
+      "description": "Stops 装备 wear. Disable before repairing.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE929E",
+          "absolute": false,
+          "on": "90909090",
+          "off": "C5FA1101"
+        }
+      ]
+    },
+    {
+      "name": "Disable 装备 Wear",
+      "description": "Turns on the built-in option to prevent 物品 wear.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4CA9601",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Disable 核心 重量",
+      "description": "Turns on the built-in 重量 limit option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D46939",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Weightless Items",
+      "description": "Removes 物品 重量. Reopen your 背包.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE1F02",
+          "absolute": false,
+          "on": "C5F857C090",
+          "off": "E8F9E8FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Three 装备 插槽",
+      "description": "Shows three 插槽 on 挡位 that already has 插槽. Back up your 保存.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE5B6B",
+          "absolute": false,
+          "on": "4408F874036A03589090",
+          "off": "0FB6C04139C7410F47C7"
+        }
+      ]
+    },
+    {
+      "name": "Auto Loot｜自动拾取",
+      "description": "Collect 战利品 automatically.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D46969",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Merge 战利品",
+      "description": "Combines nearby 战利品 into one list.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D467E9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Renewable 战利品",
+      "description": "Allows 战利品 to renew where supported.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE7AE4",
+          "absolute": false,
+          "on": "B001909090",
+          "off": "E8371C0500"
+        }
+      ]
+    },
+    {
+      "name": "战利品 Chance x2",
+      "description": "Sets the 战利品 chance multiplier to 2. Use one 战利品 chance option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "ACBEA3",
+          "absolute": false,
+          "on": "B80000004089039090",
+          "off": "C5FA1045BCC5FA1103"
+        }
+      ]
+    },
+    {
+      "name": "战利品 Chance x5",
+      "description": "Sets the 战利品 chance multiplier to 5. Use one 战利品 chance option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "ACBEA3",
+          "absolute": false,
+          "on": "B80000A04089039090",
+          "off": "C5FA1045BCC5FA1103"
+        }
+      ]
+    },
+    {
+      "name": "战利品 Chance x10",
+      "description": "Sets the 战利品 chance multiplier to 10. Use one 战利品 chance option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "ACBEA3",
+          "absolute": false,
+          "on": "B80000204189039090",
+          "off": "C5FA1045BCC5FA1103"
+        }
+      ]
+    },
+    {
+      "name": "Ignore 等级 in 装备 Search",
+      "description": "Includes higher-等级 挡位 in 装备 searches.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "ACD07D",
+          "absolute": false,
+          "on": "C645AB0190",
+          "off": "E80E28E900"
+        }
+      ]
+    },
+    {
+      "name": "-----[ CRAFTING AND SERVICES ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7E86",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "No Schematic Ingredients",
+      "description": "Removes material requirements from supported diagrams.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE8007",
+          "absolute": false,
+          "on": "31C990909090",
+          "off": "8B88E4000000"
+        }
+      ]
+    },
+    {
+      "name": "Ignore Craftsman 等级",
+      "description": "Allows lower-等级 craftsmen to make advanced 挡位.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE83CE",
+          "absolute": false,
+          "on": "31C090909090",
+          "off": "8B80F0000000"
+        }
+      ]
+    },
+    {
+      "name": "Free Crafting",
+      "description": "Craft items without paying crowns.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE28F3",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Dismantling",
+      "description": "Dismantle 挡位 without paying crowns.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE3123",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free 附魔",
+      "description": "Enchant 挡位 without paying crowns.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE2F23",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free 附魔学派 Removal",
+      "description": "Remove enchantments without paying crowns.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE2D23",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "免费升级 Removal",
+      "description": "Remove upgrades without paying crowns.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE2693",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Socket Addition",
+      "description": "Add 装备 插槽 without paying crowns.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AE2B24",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Repairs",
+      "description": "Repair 装备 without paying crowns.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "ACEC54",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        },
+        {
+          "offset": "ACEC80",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "-----[ HORSE AND BOATS ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "883F",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Faster Horse 加速度",
+      "description": "Reach higher speeds faster. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148F858",
+          "absolute": false,
+          "on": "C70600000040909090",
+          "off": "488945C8E89F455B00"
+        }
+      ]
+    },
+    {
+      "name": "Faster Horse 刹车",
+      "description": "Slow down faster. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148F916",
+          "absolute": false,
+          "on": "C7060000803F909090",
+          "off": "488945C8E8E1445B00"
+        }
+      ]
+    },
+    {
+      "name": "Larger Horse 速度 Steps",
+      "description": "Change riding 速度 in larger steps. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148F9D4",
+          "absolute": false,
+          "on": "C7060000003F909090",
+          "off": "488945C8E823445B00"
+        }
+      ]
+    },
+    {
+      "name": "No Horse Input Cooldown",
+      "description": "Remove the delay between riding inputs. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148FA92",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E865435B00"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Horse Stamina｜马匹耐力无限",
+      "description": "Ride without losing horse 体力. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148FB50",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E8A7425B00"
+        }
+      ]
+    },
+    {
+      "name": "Fast Horse 体力 后摇",
+      "description": "Recover horse 体力 faster. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148FC0E",
+          "absolute": false,
+          "on": "C7060000803F909090",
+          "off": "488945C8E8E9415B00"
+        }
+      ]
+    },
+    {
+      "name": "No Horse 体力 Cooldown",
+      "description": "Start recovering horse 体力 immediately. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148FCCC",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E82B415B00"
+        }
+      ]
+    },
+    {
+      "name": "No Horse Slowdown Cooldown",
+      "description": "Remove the delay before slowing down. Reload 设置 after switching.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "148FD8A",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E86D405B00"
+        }
+      ]
+    },
+    {
+      "name": "Indestructible Boats",
+      "description": "Prevents 输出 to your 船.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D46909",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Never Sink",
+      "description": "Stops damaged boats from sinking.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7E26D1",
+          "absolute": false,
+          "on": "90E9F9010000",
+          "off": "0F84F9010000"
+        },
+        {
+          "offset": "7E7FB7",
+          "absolute": false,
+          "on": "90E9BC010000",
+          "off": "0F84BC010000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Boats",
+      "description": "Enables the faster sailing setting. Use one 船 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7EDCD9",
+          "absolute": false,
+          "on": "EB1B",
+          "off": "751B"
+        }
+      ]
+    },
+    {
+      "name": "船 速度 x2",
+      "description": "Multiplies sailing 速度 by 2. Use one 船 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7EDCD9",
+          "absolute": false,
+          "on": "EB1B",
+          "off": "751B"
+        },
+        {
+          "offset": "448F340",
+          "absolute": false,
+          "on": "00000040000000400000004000000040",
+          "off": "00000040000000400000004000000040"
+        },
+        {
+          "offset": "7EDCF6",
+          "absolute": false,
+          "on": "C5FA100D4216CA0390909090",
+          "off": "488D0DE31E4A04C5FA10492C"
+        }
+      ]
+    },
+    {
+      "name": "船 速度 x3",
+      "description": "Multiplies sailing 速度 by 3. Use one 船 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "7EDCD9",
+          "absolute": false,
+          "on": "EB1B",
+          "off": "751B"
+        },
+        {
+          "offset": "448F360",
+          "absolute": false,
+          "on": "00004040000040400000404000004040",
+          "off": "00004040000040400000404000004040"
+        },
+        {
+          "offset": "7EDCF6",
+          "absolute": false,
+          "on": "C5FA100D6216CA0390909090",
+          "off": "488D0DE31E4A04C5FA10492C"
+        }
+      ]
+    },
+    {
+      "name": "-----[ 地图 AND 旅行 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "F983",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Fast 旅行 From Anywhere",
+      "description": "Open the 地图 and pick a signpost to 旅行 there from where you are. Does not work while fast 旅行 is blocked, such as in some 任务.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "30A3200",
+          "absolute": false,
+          "on": "488983900000004C8B5B20458B53104C8B1DB24C6F014D85DB7469453B932018010073604D8B9B181801004D85DB74544F8B14D34D85D2744B4D8B124D85D2744341813A4442475F753A41817A044973416C753049BB6C6F7765644654004D39",
+          "off": "488983900000004C8B5B20458B53104C8B1DB24C6F014D85DB7469453B932018010073604D8B9B181801004D85DB74544F8B14D34D85D2744B4D8B124D85D2744341813A4442475F753A41817A044973416C753049BB6C6F7765644654004D39"
+        },
+        {
+          "offset": "30A3260",
+          "absolute": false,
+          "on": "5A0875204C8B5B284D85DB740441C60301807E3C020F852BBF8BFEC6463C00E922BF8BFEE98FBD8BFE",
+          "off": "5A0875204C8B5B284D85DB740441C60301807E3C020F852BBF8BFEC6463C00E922BF8BFEE98FBD8BFE"
+        },
+        {
+          "offset": "195F011",
+          "absolute": false,
+          "on": "E9EA4174019090",
+          "off": "48898390000000"
+        }
+      ]
+    },
+    {
+      "name": "Enable Fast 旅行",
+      "description": "Allows fast 旅行 when temporarily blocked. A signpost may still be needed.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "50E19",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB6872B050000"
+        }
+      ]
+    },
+    {
+      "name": "Remove Regional 旅行 Restriction",
+      "description": "Allows 旅行 beyond the current area when available.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "47A35",
+          "absolute": false,
+          "on": "909090909090",
+          "off": "0F8475FDFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Reveal All 地图 Markers",
+      "description": "Shows all undiscovered 地图 markers as question marks. Reopen the 地图.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "5225D",
+          "absolute": false,
+          "on": "41B101",
+          "off": "4531C9"
+        }
+      ]
+    },
+    {
+      "name": "Reveal All Signposts",
+      "description": "Shows all signposts and harbors with their real icons. Harbors only show while sailing. Reopen the 地图.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "30A3F10",
+          "absolute": false,
+          "on": "3B35C214870174083B35DA148701750741B201C645C501448855C639C1E984E3FAFC",
+          "off": "3B35C214870174083B35DA148701750741B201C645C501448855C639C1E984E3FAFC"
+        },
+        {
+          "offset": "522B0",
+          "absolute": false,
+          "on": "E95B1C050390",
+          "off": "448855C639C1"
+        }
+      ]
+    },
+    {
+      "name": "发现 地图 Markers",
+      "description": "Shows all 地图 markers with their real icons. Reopen the 地图.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "52260",
+          "absolute": false,
+          "on": "C645C501",
+          "off": "44884DC5"
+        },
+        {
+          "offset": "522AA",
+          "absolute": false,
+          "on": "41B201",
+          "off": "4531D2"
+        }
+      ]
+    },
+    {
+      "name": "Enable Disabled 地图 Markers",
+      "description": "Shows markers hidden by the game. Reopen the 地图.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "5235D",
+          "absolute": false,
+          "on": "B300",
+          "off": "B301"
+        }
+      ]
+    },
+    {
+      "name": "-----[ WORLD AND TIME ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "964B",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Time｜冻结时间",
+      "description": "Stops the world clock. Disable before meditating.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "1489B54",
+          "absolute": false,
+          "on": "EB1C",
+          "off": "751C"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x0.5",
+      "description": "Changes how quickly the day passes. Use one clock 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F380",
+          "absolute": false,
+          "on": "0000F0410000F0410000F0410000F041",
+          "off": "0000F0410000F0410000F0410000F041"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA5905E4570003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x2",
+      "description": "Changes how quickly the day passes. Use one clock 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F3A0",
+          "absolute": false,
+          "on": "0000F0420000F0420000F0420000F042",
+          "off": "0000F0420000F0420000F0420000F042"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA590504580003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x5",
+      "description": "Changes how quickly the day passes. Use one clock 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F3C0",
+          "absolute": false,
+          "on": "00009643000096430000964300009643",
+          "off": "00009643000096430000964300009643"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA590524580003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x10",
+      "description": "Changes how quickly the day passes. Use one clock 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F3E0",
+          "absolute": false,
+          "on": "00001644000016440000164400001644",
+          "off": "00001644000016440000164400001644"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA590544580003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Weather",
+      "description": "Stops natural weather changes.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "18645D7",
+          "absolute": false,
+          "on": "EB0C",
+          "off": "750C"
+        }
+      ]
+    },
+    {
+      "name": "Slow Motion｜慢动作",
+      "description": "Changes game 速度 to 0.五次. May affect scenes. Use one game 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F400",
+          "absolute": false,
+          "on": "0000003F0000003F0000003F0000003F",
+          "off": "0000003F0000003F0000003F0000003F"
+        },
+        {
+          "offset": "30A3300",
+          "absolute": false,
+          "on": "C5FA5905F8C03E015B415E5DC3CCCCCC",
+          "off": "C5FA5905F8C03E015B415E5DC3CCCCCC"
+        },
+        {
+          "offset": "1456CFC",
+          "absolute": false,
+          "on": "E9FFC5C401",
+          "off": "5B415E5DC3"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2｜游戏速度×2",
+      "description": "Changes game 速度 to 2x. May affect scenes. Use one game 速度 option.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "448F420",
+          "absolute": false,
+          "on": "00000040000000400000004000000040",
+          "off": "00000040000000400000004000000040"
+        },
+        {
+          "offset": "30A3340",
+          "absolute": false,
+          "on": "C5FA5905D8C03E015B415E5DC3CCCCCC",
+          "off": "C5FA5905D8C03E015B415E5DC3CCCCCC"
+        },
+        {
+          "offset": "1456CFC",
+          "absolute": false,
+          "on": "E93FC6C401",
+          "off": "5B415E5DC3"
+        }
+      ]
+    },
+    {
+      "name": "Allow Manual Saving",
+      "description": "Bypasses some 保存 restrictions. Avoid saving during scenes or transitions.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "815FE1",
+          "absolute": false,
+          "on": "31C9",
+          "off": "B101"
+        },
+        {
+          "offset": "815FF2",
+          "absolute": false,
+          "on": "31C990",
+          "off": "0F95C1"
+        }
+      ]
+    },
+    {
+      "name": "跳过对话 Lines",
+      "description": "Allows skipping more lines of 对话.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "E9D0C1",
+          "absolute": false,
+          "on": "C60301",
+          "off": "448833"
+        }
+      ]
+    },
+    {
+      "name": "-----[ 昆特牌 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "AA8F",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Decks｜解锁全部卡组",
+      "description": "Makes locked 阵营 decks available for selection.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "2593F7",
+          "absolute": false,
+          "on": "B0019090",
+          "off": "0FB64134"
+        }
+      ]
+    },
+    {
+      "name": "昆特牌 Collection Access",
+      "description": "Treats cards as owned. Does not add them permanently.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "25966E",
+          "absolute": false,
+          "on": "C60301",
+          "off": "408833"
+        },
+        {
+          "offset": "2597B5",
+          "absolute": false,
+          "on": "C60001",
+          "off": "C60000"
+        }
+      ]
+    },
+    {
+      "name": "Three Copies of Owned Cards",
+      "description": "Reports three copies of cards already in your collection.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "258AC2",
+          "absolute": false,
+          "on": "6A035E",
+          "off": "8B7004"
+        }
+      ]
+    },
+    {
+      "name": "Skip 昆特牌 Tutorial",
+      "description": "Skips the introductory 昆特牌 tutorial.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "259BC9",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB687F8000000"
+        }
+      ]
+    },
+    {
+      "name": "Skip 卡组 Tutorial",
+      "description": "Skips the 卡组 建造 tutorial.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "259C79",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB687F9000000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ 相机 AND DEBUG ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "B300",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Free 相机 - R3",
+      "description": "Press R3 to toggle. Square teleports you to the 相机. 缩圈 exits. 退出 the 相机 before turning this off.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "4D40851",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        },
+        {
+          "offset": "30A3380",
+          "absolute": false,
+          "on": "4883EC10C5FA1104244889DF4489FE4489F2E8595A3BFEC5FA1004244883C41084C00F856E6A76FD4889DF80BF1801000001E9496776FD",
+          "off": "4883EC10C5FA1104244889DF4489FE4489F2E8595A3BFEC5FA1004244883C41084C00F856E6A76FD4889DF80BF1801000001E9496776FD"
+        },
+        {
+          "offset": "1458E3B",
+          "absolute": false,
+          "on": "4180FF93",
+          "off": "4183FF70"
+        },
+        {
+          "offset": "809AF9",
+          "absolute": false,
+          "on": "E9829889029090",
+          "off": "80BF1801000001"
+        }
+      ]
+    },
+    {
+      "name": "Debug Quest 菜单",
+      "description": "Enables the quest 菜单 check. The 菜单 may be missing on PS5.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "2317F9",
+          "absolute": false,
+          "on": "C60201",
+          "off": "C60200"
+        }
+      ]
+    },
+    {
+      "name": "调试控制台 Check",
+      "description": "Allows the console check. A keyboard or debug 构筑 may still be needed.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "809F78",
+          "absolute": false,
+          "on": "90909090",
+          "off": "44224729"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "name": "最后生还者: Part I",
+  "id": "PPSA07642",
+  "version": "02.002.000",
+  "process": "eboot.bin",
+  "credits": [
+    "created by RomaniEs",
+    "Yharnam - older PPSA03396 v02.000.000 ammunition trainer reference",
+    "RomaniEs - PPSA07642 v02.002.000 ammunition adaptation, native modifier analysis and JSON packaging"
+  ],
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "无限弹药 / 无需换弹",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Equip a loaded firearm, then enable. Prevents loaded ammunition from decreasing when firing, so reloading is not needed. Does not create a missing weapon. Disable to restore 普通 ammunition consumption. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Equip a loaded firearm, then enable. Prevents loaded ammunition from decreasing when firing, so reloading is not needed. Does not create a missing weapon. Disable to restore 普通 ammunition consumption. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "23A2C0D",
+          "on": "9090",
+          "off": "FFC9",
+          "expected": "FFC9",
+          "absolute": false
+        },
+        {
+          "offset": "239F31E",
+          "on": "90909090909090",
+          "off": "66FF88F00B0000",
+          "expected": "66FF88F00B0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite 近战 武器耐久度",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Prevents 近战-武器耐久度 loss. Equip an existing, usable 近战 weapon. Does not add or repair a weapon that is already broken. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Prevents 近战-武器耐久度 loss. Equip an existing, usable 近战 weapon. Does not add or repair a weapon that is already broken. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4C6B9C1",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Crafting｜无限制作",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Enables the native infinite-crafting modifier. Use an unlocked recipe in the crafting 菜单. Native gameplay-modifier changes or 加载中 may reset this option; re-enable it if CheatRunner shows OFF. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Enables the native infinite-crafting modifier. Use an unlocked recipe in the crafting 菜单. Native gameplay-modifier changes or 加载中 may reset this option; re-enable it if CheatRunner shows OFF. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D06F67",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Crafted 物品 Usage",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Keeps owned crafted consumables available when used, such as a 燃烧瓶 or 生命 kit. Requires an existing 物品; does not add missing items. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Keeps owned crafted consumables available when used, such as a 燃烧瓶 or 生命 kit. Requires an existing 物品; does not add missing items. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D06F68",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Sprint｜无限冲刺",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Maintains sprint 能量 while running. Sprint where the game allows 普通 movement; story sequences can still restrict sprinting. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Maintains sprint 能量 while running. Sprint where the game allows 普通 movement; story sequences can still restrict sprinting. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D0616D",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "一击必杀 (Firearms)",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Uses the native one-shot 输出 modifier for player-fired shots. Test a regular hostile enemy with one 身体射击. 近战 attacks and scripted encounters are outside the verified 瞄准镜. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Uses the native one-shot 输出 modifier for player-fired shots. Test a regular hostile enemy with one 身体射击. 近战 attacks and scripted encounters are outside the verified 瞄准镜. Disable to restore the 普通 setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D06388",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

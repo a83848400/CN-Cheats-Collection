@@ -1,0 +1,134 @@
+{
+  "name": "刺客信条 个体值: 黑色 Flag",
+  "id": "CUSA00010",
+  "version": "01.04",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "无限生命 & Ship 生命",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "1F9E6E8",
+          "on": "668983AA000000",
+          "off": "668993AA000000"
+        },
+        {
+          "offset": "3E25C20",
+          "on": "41813C24E0059B0475154183BC248001000000750AC4C17A109C2430010000C4C17A119C2458010000E9D1EE5FFE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2424B15",
+          "on": "E90611A0019090909090",
+          "off": "C4C17A119C2458010000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Oxygen｜无限氧气",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "1F976EC",
+          "on": "9090909090909090",
+          "off": "C5FA1180E0000000"
+        }
+      ]
+    },
+    {
+      "name": "Freeze 金钱/但是/Consumables/Ship 但是",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "27693C3",
+          "on": "9090",
+          "off": "29F0"
+        },
+        {
+          "offset": "2AA9D8A",
+          "on": "44894840",
+          "off": "44897040"
+        }
+      ]
+    },
+    {
+      "name": "No Reload｜无需换弹",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "1B45AEB",
+          "on": "9090",
+          "off": "29F1"
+        }
+      ]
+    },
+    {
+      "name": "最大 Cargo",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "3E25C60",
+          "on": "8B4F10B9D0070000E9873A94FE",
+          "off": "00000000000000000000000000"
+        },
+        {
+          "offset": "27696ED",
+          "on": "E96EC56B01",
+          "off": "8B4F1029F1"
+        }
+      ]
+    },
+    {
+      "name": "Wanted 等级 always 杰洛 (Ship)",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "2973BA5",
+          "on": "89730890",
+          "off": "44896308"
+        }
+      ]
+    },
+    {
+      "name": "Freeze SSI Alert and Detection",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "1D3C6D0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "1D3CAE0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "1D36030",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Enemies 睡眠 forever (睡眠 Darts)",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "1B3642C",
+          "on": "90909090",
+          "off": "C5FA5CC1"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf & Saso"
+  ]
+}

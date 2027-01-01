@@ -1,0 +1,30 @@
+{
+  "name": "Atlas Fallen: Reign of 沙子",
+  "id": "PPSA03388",
+  "version": "01.005.400",
+  "process": "eboot.bin",
+  "credits": [
+    "ToKaMaK0 / Codex"
+  ],
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Boost Small 祭品 Gains / Больше дани за малые награды",
+      "hint": "Classic 118886 solo only. Enable before a small 祭品 报酬 (1-255), then 回合 off. Avoid 交易 and large rewards. / Только Classic 118886, одиночная игра. Включите перед малой наградой (1–255 дани), затем отключите. Не используйте при торговле и крупных наградах.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "0x2CE33FE",
+          "on": "6A104158B527",
+          "off": "41B810000000",
+          "section": 0,
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

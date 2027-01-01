@@ -1,0 +1,1185 @@
+{
+  "name": "雷曼 Origins: Enhanced Edition",
+  "id": "PPSA34569",
+  "version": "01.001.000",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "-----[ PLAYER ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958121",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode｜神模式",
+      "description": "格挡 普通 hits. Falls and scripted deaths can still kill you.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x33F86E",
+          "on": "83CA01",
+          "off": "0B5134",
+          "expected": "0B5134",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite 心",
+      "description": "Keep your heart when hit. Get a heart first.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x52995A",
+          "on": "E93601000090909090",
+          "off": "4585ED0F84B5000000",
+          "expected": "4585ED0F84B5000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x529AE0",
+          "on": "C39090909090",
+          "off": "8B8710010000",
+          "expected": "8B8710010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Start With Red Heart",
+      "description": "Start with a red heart. Choose one before 加载中 a 等级.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x529C77",
+          "on": "B801000000",
+          "off": "E8B48DCCFF",
+          "expected": "E8B48DCCFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x529D3E",
+          "on": "B801000000",
+          "off": "E8ED8CCCFF",
+          "expected": "E8ED8CCCFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x533CA6",
+          "on": "B801000000",
+          "off": "E885EDCBFF",
+          "expected": "E885EDCBFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Start With 金币 Heart",
+      "description": "Start with a 金币 heart. Choose one before 加载中 a 等级.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x529C77",
+          "on": "B802000000",
+          "off": "E8B48DCCFF",
+          "expected": "E8B48DCCFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x529D3E",
+          "on": "B802000000",
+          "off": "E8ED8CCCFF",
+          "expected": "E8ED8CCCFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x533CA6",
+          "on": "B802000000",
+          "off": "E885EDCBFF",
+          "expected": "E885EDCBFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Start With Diamond Heart",
+      "description": "Start with a diamond heart. Choose one before 加载中 a 等级.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x529C77",
+          "on": "B803000000",
+          "off": "E8B48DCCFF",
+          "expected": "E8B48DCCFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x529D3E",
+          "on": "B803000000",
+          "off": "E8ED8CCCFF",
+          "expected": "E8ED8CCCFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x533CA6",
+          "on": "B803000000",
+          "off": "E885EDCBFF",
+          "expected": "E885EDCBFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "金币 Heart Pickups",
+      "description": "Upgrade a red heart to 金币 with another heart pickup.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x52991E",
+          "on": "B802000000",
+          "off": "E80D91CCFF",
+          "expected": "E80D91CCFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Active 妖精 Blessing",
+      "description": "Enable 妖精 Blessing for the 队伍. Reload the 等级.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x53983A",
+          "on": "B801000000",
+          "off": "E8718ECBFF",
+          "expected": "E8718ECBFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x54DC7B",
+          "on": "B801000000",
+          "off": "E8304ACAFF",
+          "expected": "E8304ACAFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x54F8CB",
+          "on": "B801000000",
+          "off": "E8E02DCAFF",
+          "expected": "E8E02DCAFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x54F8FA",
+          "on": "B801000000",
+          "off": "E8B12DCAFF",
+          "expected": "E8B12DCAFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x54F92E",
+          "on": "B801000000",
+          "off": "E87D2DCAFF",
+          "expected": "E87D2DCAFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "不会死亡 Count",
+      "description": "停止 new deaths from adding to player totals.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x52979A",
+          "on": "909090909090",
+          "off": "FF8720010000",
+          "expected": "FF8720010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5297B0",
+          "on": "909090909090",
+          "off": "FF8720010000",
+          "expected": "FF8720010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No 等级 Game Over Count",
+      "description": "停止 the current 等级 game over 计数器 from 崛起.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x569B20",
+          "on": "90909090",
+          "off": "41FF467C",
+          "expected": "41FF467C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "First Attempt",
+      "description": "Keep the 等级 attempt count at one. Enable before entering.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x513830",
+          "on": "B801000000909090",
+          "off": "8B87A01A0000FFC0",
+          "expected": "8B87A01A0000FFC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ LUMS ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958122",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "999 Lums",
+      "description": "Set your Lums to 999 on pickup. Choose one Lum amount.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96EC02",
+          "on": "488B05671DA400488B80481B0000C704B8E7030000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x25EB5A",
+          "on": "E8A3007100",
+          "off": "E8C1350000",
+          "expected": "E8C1350000",
+          "absolute": false
+        },
+        {
+          "offset": "0x25ED2A",
+          "on": "E8D3FE7000",
+          "off": "E8F1330000",
+          "expected": "E8F1330000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Lums x2",
+      "description": "Multiply Lum pickups by 2. Choose one Lum amount.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96EC02",
+          "on": "6BF602E916358FFF",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x25EB5A",
+          "on": "E8A3007100",
+          "off": "E8C1350000",
+          "expected": "E8C1350000",
+          "absolute": false
+        },
+        {
+          "offset": "0x25ED2A",
+          "on": "E8D3FE7000",
+          "off": "E8F1330000",
+          "expected": "E8F1330000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Lums x5",
+      "description": "Multiply Lum pickups by 5. Choose one Lum amount.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96EC02",
+          "on": "6BF605E916358FFF",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x25EB5A",
+          "on": "E8A3007100",
+          "off": "E8C1350000",
+          "expected": "E8C1350000",
+          "absolute": false
+        },
+        {
+          "offset": "0x25ED2A",
+          "on": "E8D3FE7000",
+          "off": "E8F1330000",
+          "expected": "E8F1330000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Lums x10｜点亮世界 X10",
+      "description": "Multiply Lum pickups by 10. Choose one Lum amount.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96EC02",
+          "on": "6BF60AE916358FFF",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x25EB5A",
+          "on": "E8A3007100",
+          "off": "E8C1350000",
+          "expected": "E8C1350000",
+          "absolute": false
+        },
+        {
+          "offset": "0x25ED2A",
+          "on": "E8D3FE7000",
+          "off": "E8F1330000",
+          "expected": "E8F1330000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Lums 十倍",
+      "description": "Multiply Lum pickups by 100. Choose one Lum amount.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96EC02",
+          "on": "6BF664E916358FFF",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x25EB5A",
+          "on": "E8A3007100",
+          "off": "E8C1350000",
+          "expected": "E8C1350000",
+          "absolute": false
+        },
+        {
+          "offset": "0x25ED2A",
+          "on": "E8D3FE7000",
+          "off": "E8F1330000",
+          "expected": "E8F1330000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Lum Loss",
+      "description": "Keep Lums when a hit would knock them loose.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x34BBB1",
+          "on": "90909090",
+          "off": "42FF0CB0",
+          "expected": "42FF0CB0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "简单 Lum Challenges",
+      "description": "Earn both Lum rewards when finishing an eligible 等级.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4D29BF",
+          "on": "30D290",
+          "off": "0F9FC2",
+          "expected": "0F9FC2",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D29DD",
+          "on": "9090",
+          "off": "7F11",
+          "expected": "7F11",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ 计时挑战 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958123",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "冻结时间 攻击 计时器",
+      "description": "暂停 the clock at its current time.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x535AF3",
+          "on": "9090909090909090",
+          "off": "C5FA1183981B0000",
+          "expected": "C5FA1183981B0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reset 计时挑战 计时器",
+      "description": "领地 the clock at 杰洛. 回合 off to 继续.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x535AC3",
+          "on": "C5F857C090909090",
+          "off": "C5FA1083981B0000",
+          "expected": "C5FA1083981B0000",
+          "absolute": false
+        },
+        {
+          "offset": "0x535AD8",
+          "on": "9090909090909090",
+          "off": "C5FA5880D0010000",
+          "expected": "C5FA5880D0010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "计时挑战 计时器 x0.5",
+      "description": "Run the clock at 50% 速度. Choose one 计时器 option.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x936603",
+          "on": "C5FA1088D0010000C5F2590D7D1A8500C5FA58C1E9C4F4BFFF",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x535AD8",
+          "on": "E9260B4000909090",
+          "off": "C5FA5880D0010000",
+          "expected": "C5FA5880D0010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "计时挑战 计时器 x0.25",
+      "description": "Run the clock at 25% 速度. Choose one 计时器 option.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x936603",
+          "on": "C5FA1088D0010000C5F2590DD51B8500C5FA58C1E9C4F4BFFF",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x535AD8",
+          "on": "E9260B4000909090",
+          "off": "C5FA5880D0010000",
+          "expected": "C5FA5880D0010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "简单 金币 Medal",
+      "description": "Beat both time targets by finishing a 计时挑战.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4D2966",
+          "on": "9090",
+          "off": "7C29",
+          "expected": "7C29",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D2982",
+          "on": "9090",
+          "off": "7C0D",
+          "expected": "7C0D",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Early 计时挑战",
+      "description": "Make the clock available before clearing an eligible 等级.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x53390C",
+          "on": "B801000000",
+          "off": "E82FBCFFFF",
+          "expected": "E82FBCFFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x533D57",
+          "on": "B801000000",
+          "off": "E8E4B7FFFF",
+          "expected": "E8E4B7FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x533E2A",
+          "on": "B801000000",
+          "off": "E811B7FFFF",
+          "expected": "E811B7FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x533EFC",
+          "on": "B801000000",
+          "off": "E83FB6FFFF",
+          "expected": "E83FB6FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x513816",
+          "on": "B801000000",
+          "off": "E825BD0100",
+          "expected": "E825BD0100",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ COLLECTIBLES ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958124",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Cages on 破防",
+      "description": "Count three cages when you 破防 one. Use on three-cage levels.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x53207F",
+          "on": "B9070000009090909090",
+          "off": "B901000000C4E261F7C9",
+          "expected": "B901000000C4E261F7C9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Electoons",
+      "description": "Count 246 Electoons for rewards and entry requirements.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x531990",
+          "on": "B8F6000000C390",
+          "off": "488B87A0020000",
+          "expected": "488B87A0020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x531924",
+          "on": "B8F6000000",
+          "off": "E837EE0300",
+          "expected": "E837EE0300",
+          "absolute": false
+        },
+        {
+          "offset": "0x537EFF",
+          "on": "B8F6000000",
+          "off": "E85C880300",
+          "expected": "E85C880300",
+          "absolute": false
+        },
+        {
+          "offset": "0x5385C7",
+          "on": "B8F6000000",
+          "off": "E894810300",
+          "expected": "E894810300",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Skull Teeth",
+      "description": "Count ten Skull Teeth at 地图 gates and the tooth display.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x52DE20",
+          "on": "B80A000000C390909090",
+          "off": "4889FA488BBFA0020000",
+          "expected": "4889FA488BBFA0020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x52DE50",
+          "on": "B80A000000C390",
+          "off": "488B87A0020000",
+          "expected": "488B87A0020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x537F19",
+          "on": "B80A000000",
+          "off": "E882860300",
+          "expected": "E882860300",
+          "absolute": false
+        },
+        {
+          "offset": "0x5385EA",
+          "on": "B80A000000",
+          "off": "E8B17F0300",
+          "expected": "E8B17F0300",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ UNLOCKS ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958125",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 领土 of the Livid Dead",
+      "description": "Open the final tooth 大门. Revisit the 大门 after enabling.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x52DE60",
+          "on": "B801000000C390",
+          "off": "488B8FA0020000",
+          "expected": "488B8FA0020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore 地图 Requirements",
+      "description": "Bypass Electoon and tooth requirements on visible paths.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4B8D11",
+          "on": "B800000000",
+          "off": "E84A2F0700",
+          "expected": "E84A2F0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B8D35",
+          "on": "B800000000",
+          "off": "E8B62E0700",
+          "expected": "E8B62E0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B8F27",
+          "on": "B800000000",
+          "off": "E8342D0700",
+          "expected": "E8342D0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B8F4B",
+          "on": "B800000000",
+          "off": "E8A02C0700",
+          "expected": "E8A02C0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B8FD7",
+          "on": "B800000000",
+          "off": "E8842C0700",
+          "expected": "E8842C0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4BCE82",
+          "on": "B800000000",
+          "off": "E8D9ED0600",
+          "expected": "E8D9ED0600",
+          "absolute": false
+        },
+        {
+          "offset": "0x53192C",
+          "on": "E981FDFFFF90",
+          "off": "0F8680FDFFFF",
+          "expected": "0F8680FDFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 世界地图 Levels",
+      "description": "Make locked 地图 nodes selectable. Reopen the 地图. Progress may 保存.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x88540B",
+          "on": "4883EC08E8DC86CAFF4883C40883F8027705B801000000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B827C",
+          "on": "E88AD13C00",
+          "off": "E86F580700",
+          "expected": "E86F580700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B8482",
+          "on": "E884CF3C00",
+          "off": "E869560700",
+          "expected": "E869560700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B8C9C",
+          "on": "E86AC73C00",
+          "off": "E84F4E0700",
+          "expected": "E84F4E0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B8CD0",
+          "on": "E836C73C00",
+          "off": "E81B4E0700",
+          "expected": "E81B4E0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x4BE68F",
+          "on": "E8776D3C00",
+          "off": "E85CF40600",
+          "expected": "E85CF40600",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Costumes",
+      "description": "Bypass Electoon requirements for character choices.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x37DE9D",
+          "on": "B00190",
+          "off": "0F93C0",
+          "expected": "0F93C0",
+          "absolute": false
+        },
+        {
+          "offset": "0x37DEEF",
+          "on": "B8F6000000",
+          "off": "E89C3A1B00",
+          "expected": "E89C3A1B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x37DFA4",
+          "on": "B8F6000000",
+          "off": "E8E7391B00",
+          "expected": "E8E7391B00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Concept Art",
+      "description": "Show locked artwork. Reopen the gallery after enabling.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x37F732",
+          "on": "B801000000",
+          "off": "E8F9181F00",
+          "expected": "E8F9181F00",
+          "absolute": false
+        },
+        {
+          "offset": "0x3808B8",
+          "on": "B10190",
+          "off": "0F93C1",
+          "expected": "0F93C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Both Frescos",
+      "description": "Show both completed frescos and allow their scenes to play.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x38BCBC",
+          "on": "4539ED90",
+          "off": "4183FD1E",
+          "expected": "4183FD1E",
+          "absolute": false
+        },
+        {
+          "offset": "0x38BD8A",
+          "on": "9090",
+          "off": "7514",
+          "expected": "7514",
+          "absolute": false
+        },
+        {
+          "offset": "0x38C3FE",
+          "on": "B00190",
+          "off": "0F94C0",
+          "expected": "0F94C0",
+          "absolute": false
+        },
+        {
+          "offset": "0x38C4BE",
+          "on": "9090",
+          "off": "752B",
+          "expected": "752B",
+          "absolute": false
+        },
+        {
+          "offset": "0x38C64C",
+          "on": "9090",
+          "off": "7554",
+          "expected": "7554",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ GAME 速度 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958126",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Game 速度x0.25",
+      "description": "Run gameplay at 25% 速度. Choose one 速度.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x20BB",
+          "on": "488B3DAEE83A01C5FA59051E611801488B07",
+          "off": "488D0DAEE83A01C5FA594014488B39488B07",
+          "expected": "488D0DAEE83A01C5FA594014488B39488B07",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Game 速度 x0.5",
+      "description": "Run gameplay at 50% 速度. Choose one 速度.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x20BB",
+          "on": "488B3DAEE83A01C5FA5905C65F1801488B07",
+          "off": "488D0DAEE83A01C5FA594014488B39488B07",
+          "expected": "488D0DAEE83A01C5FA594014488B39488B07",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "游戏速度×1.5",
+      "description": "Run gameplay at 150% 速度. Choose one 速度.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x20BB",
+          "on": "488B3DAEE83A01C5FA5905C6621801488B07",
+          "off": "488D0DAEE83A01C5FA594014488B39488B07",
+          "expected": "488D0DAEE83A01C5FA594014488B39488B07",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2｜游戏速度×2",
+      "description": "Run gameplay at 200% 速度. Choose one 速度.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x20BB",
+          "on": "488B3DAEE83A01C5FA59059A601801488B07",
+          "off": "488D0DAEE83A01C5FA594014488B39488B07",
+          "expected": "488D0DAEE83A01C5FA594014488B39488B07",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ 相机 ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958127",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "相机 缩放 Out +0.5",
+      "description": "抽取 the 相机 back. Choose one 缩放 setting.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x29C219",
+          "on": "C5FA114DD4C5F82945B0C5FA100D65BEEE00",
+          "off": "488B01C5FA114DD4C5F82945B0C5FA10484C",
+          "expected": "488B01C5FA114DD4C5F82945B0C5FA10484C",
+          "absolute": false
+        },
+        {
+          "offset": "0x29EA73",
+          "on": "C5EA58151596EE00",
+          "off": "488B01C5EA58504C",
+          "expected": "488B01C5EA58504C",
+          "absolute": false
+        },
+        {
+          "offset": "0x2A0385",
+          "on": "C5FA5805037DEE00",
+          "off": "488B01C5FA58404C",
+          "expected": "488B01C5FA58404C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "相机 缩放 Out +1.0",
+      "description": "抽取 the 相机 back. Choose one 缩放 setting.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x29C219",
+          "on": "C5FA114DD4C5F82945B0C5FA100D55BEEE00",
+          "off": "488B01C5FA114DD4C5F82945B0C5FA10484C",
+          "expected": "488B01C5FA114DD4C5F82945B0C5FA10484C",
+          "absolute": false
+        },
+        {
+          "offset": "0x29EA73",
+          "on": "C5EA58150596EE00",
+          "off": "488B01C5EA58504C",
+          "expected": "488B01C5EA58504C",
+          "absolute": false
+        },
+        {
+          "offset": "0x2A0385",
+          "on": "C5FA5805F37CEE00",
+          "off": "488B01C5FA58404C",
+          "expected": "488B01C5FA58404C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "相机 缩放 Out +2.0",
+      "description": "抽取 the 相机 back. Choose one 缩放 setting.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x29C219",
+          "on": "C5FA114DD4C5F82945B0C5FA100D39BFEE00",
+          "off": "488B01C5FA114DD4C5F82945B0C5FA10484C",
+          "expected": "488B01C5FA114DD4C5F82945B0C5FA10484C",
+          "absolute": false
+        },
+        {
+          "offset": "0x29EA73",
+          "on": "C5EA5815E996EE00",
+          "off": "488B01C5EA58504C",
+          "expected": "488B01C5EA58504C",
+          "absolute": false
+        },
+        {
+          "offset": "0x2A0385",
+          "on": "C5FA5805D77DEE00",
+          "off": "488B01C5FA58404C",
+          "expected": "488B01C5FA58404C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ EXTRAS ]-----",
+      "description": "",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x958128",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep All Players Together",
+      "description": "Keep 合作模式 players together. Enable before the session starts.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2453F5",
+          "on": "EB09",
+          "off": "7413",
+          "expected": "7413",
+          "absolute": false
+        },
+        {
+          "offset": "0x245400",
+          "on": "B9010000009090",
+          "off": "31C985C00F95C1",
+          "expected": "31C985C00F95C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "跳过开场 Logos",
+      "description": "Skip 起手 logos if enabled before they 读取.",
+      "type": "checkbox｜复选框",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xC41",
+          "on": "EB0E",
+          "off": "7426",
+          "expected": "7426",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

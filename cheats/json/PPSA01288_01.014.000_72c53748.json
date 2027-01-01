@@ -1,0 +1,45 @@
+{
+  "name": "Sackboy: A Big 冒险模式",
+  "id": "PPSA01288",
+  "version": "01.014.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Infinite Lives｜无限生命",
+      "description": "Sackboy's 生活 计数器 no longer decreases when he dies.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "11718F2",
+          "on": "909090909090",
+          "off": "898B64060000"
+        }
+      ]
+    },
+    {
+      "name": "Pickup 铃钱 十倍",
+      "description": "Each bell picked up 意志 give you 100 铃钱. 回合 off once you have enough to avoid a crash",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "11321F0",
+          "on": "E90B35E20490",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "5F55700",
+          "on": "85D27E036BD264554889E54157E9E4CA1DFB",
+          "off": "000000000000000000000000000000000000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "xplar"
+  ]
+}

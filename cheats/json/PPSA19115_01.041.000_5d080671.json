@@ -1,0 +1,73 @@
+{
+  "name": "Dave The Diver｜潜水员戴夫",
+  "id": "PPSA19115",
+  "version": "01.041.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Infinite Ammo｜无限弹药",
+      "type": "checkbox｜复选框",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x16FC688",
+          "on": "9090",
+          "off": "FFC8"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Oxygen｜无限氧气",
+      "type": "checkbox｜复选框",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x17177B6",
+          "on": "C5F057C9",
+          "off": "C5F057CA"
+        }
+      ]
+    },
+    {
+      "name": "No 重量 Added",
+      "type": "checkbox｜复选框",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x1A9BAC7",
+          "on": "C5F057C990909090",
+          "off": "C5FA588D60FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "No Damage Taken｜不受伤害",
+      "type": "checkbox｜复选框",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x669646",
+          "on": "9090909090909090",
+          "off": "C5FA5C850CFFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Artisan's Flame",
+      "type": "checkbox｜复选框",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x1D795E0",
+          "on": "909090",
+          "off": "2B503C"
+        }
+      ]
+    }
+  ]
+}

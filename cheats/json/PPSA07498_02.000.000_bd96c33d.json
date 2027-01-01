@@ -1,0 +1,2375 @@
+{
+  "name": "Asterix & Obelix XXL 3: The 水晶 Menhir",
+  "id": "PPSA07498",
+  "version": "02.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "-----[生命 & Potions]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6001E3",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode｜神模式",
+      "type": "checkbox｜复选框",
+      "description": "Blocks hit reactions and 输出 from enemy attacks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7064FC",
+          "on": "E985050000909090909090",
+          "off": "84C0740F410A9D10420000",
+          "expected": "84C0740F410A9D10420000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health｜无限生命",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Prevents direct 生命 loss from 输出 events.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7081BE",
+          "on": "C390909090",
+          "off": "E95D18F3FF",
+          "expected": "E95D18F3FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite 魔法 药水",
+      "type": "checkbox｜复选框",
+      "description": "Keeps your potions when you drink them.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7142B1",
+          "on": "9090",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        },
+        {
+          "offset": "0x714345",
+          "on": "9090",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Full Potions",
+      "type": "checkbox｜复选框",
+      "description": "Refills all available 药水 slots automatically.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70B6BC",
+          "on": "89C8E94D000000909090909090909090",
+          "off": "498B542420488B522080BA6D18000000",
+          "expected": "498B542420488B522080BA6D18000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full 生命 on 等级 Reset",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Restores both heroes to full 生命 during 等级 resets.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x707FF1",
+          "on": "EB17",
+          "off": "7417",
+          "expected": "7417",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Movement]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6005C8",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "英雄 速度 x0.5",
+      "type": "checkbox｜复选框",
+      "description": "Slows your 英雄 to 半场 速度. Use one 速度.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B80000003FC5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "英雄 速度 x2",
+      "type": "checkbox｜复选框",
+      "description": "Increases 英雄 速度 to 2 times 普通. Use one 速度.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B800000040C5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "英雄 速度 x4",
+      "type": "checkbox｜复选框",
+      "description": "Increases 英雄 速度 to 4 times 普通. Use one 速度.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B800008040C5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "英雄 速度x8",
+      "type": "checkbox｜复选框",
+      "description": "Increases 英雄 速度 to 8 times 普通. Use one 速度.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B800000041C5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Combat & Idefix]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x60128A",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "无限连击 Gauge",
+      "type": "checkbox｜复选框",
+      "description": "Keeps the special 攻击 gauge full after it changes.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728802",
+          "on": "90909090",
+          "off": "C5EA5DC9",
+          "expected": "C5EA5DC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Combo Timer｜连击计时不衰减",
+      "type": "checkbox｜复选框",
+      "description": "Stops your combo from expiring between hits.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70C065",
+          "on": "90909090",
+          "off": "C5F25C0E",
+          "expected": "C5F25C0E",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Full Combo Gauge",
+      "type": "checkbox｜复选框",
+      "description": "Fills the special 攻击 gauge on a successful combo hit.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728BC6",
+          "on": "C5FA1083403C000090909090",
+          "off": "C5F2588B3C3C0000C5FA58C1",
+          "expected": "C5F2588B3C3C0000C5FA58C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Gain x2",
+      "type": "checkbox｜复选框",
+      "description": "Multiplies 普通 combo 能量 gain by 2. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728B9A",
+          "on": "C5FA100D62F34C00",
+          "off": "C5FA100D0A1A4D00",
+          "expected": "C5FA100D0A1A4D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Gain x5",
+      "type": "checkbox｜复选框",
+      "description": "Multiplies 普通 combo 能量 gain by 5. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728B9A",
+          "on": "C5FA100D66F44C00",
+          "off": "C5FA100D0A1A4D00",
+          "expected": "C5FA100D0A1A4D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Gain x10",
+      "type": "checkbox｜复选框",
+      "description": "Multiplies 普通 combo 能量 gain by 10. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728B9A",
+          "on": "C5FA100D22F34C00",
+          "off": "C5FA100D0A1A4D00",
+          "expected": "C5FA100D0A1A4D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Idefix Gauge",
+      "type": "checkbox｜复选框",
+      "description": "Calling Idefix no longer drains his gauge.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7294E9",
+          "on": "C787AC3500000000803FC5FA1087AC35000090909090909090909090",
+          "off": "C5FA100DF7114D00C5F25EC0C5FA5887AC350000C5FA1187AC350000",
+          "expected": "C5FA100DF7114D00C5F25EC0C5FA5887AC350000C5FA1187AC350000",
+          "absolute": false
+        },
+        {
+          "offset": "0x727CCE",
+          "on": "C783AC3500000000803FC5FA1083AC35000090909090909090909090",
+          "off": "C5FA100D122A4D00C5F25EC0C5FA5883AC350000C5FA1183AC350000",
+          "expected": "C5FA100D122A4D00C5F25EC0C5FA5883AC350000C5FA1183AC350000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Idefix Recharge",
+      "type": "checkbox｜复选框",
+      "description": "Refills the Idefix gauge as soon as it starts recharging.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CE9F",
+          "on": "C5F828C8909090909090909090909090909090",
+          "off": "C4C17A5E942450350000C4C16A5917C5F259CA",
+          "expected": "C4C17A5E942450350000C4C16A5917C5F259CA",
+          "absolute": false
+        },
+        {
+          "offset": "0x70CE34",
+          "on": "C5F828D19090909090909090909090",
+          "off": "C4C1725E942458350000C4C16A5917",
+          "expected": "C4C1725E942458350000C4C16A5917",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Combo Multiplier",
+      "type": "checkbox｜复选框",
+      "description": "Grants the highest available 能量 multiplier from the first hit.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728E6E",
+          "on": "9090",
+          "off": "77F0",
+          "expected": "77F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Helmets & Shop]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601497",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Helmets｜无限头盔",
+      "type": "checkbox｜复选框",
+      "description": "Keep your helmets after a purchase. You still need enough to buy.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x699CE8",
+          "on": "909090",
+          "off": "4429E2",
+          "expected": "4429E2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Shopping",
+      "type": "checkbox｜复选框",
+      "description": "Buy available items even with no helmets.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x695EBD",
+          "on": "39C090",
+          "off": "4139C5",
+          "expected": "4139C5",
+          "absolute": false
+        },
+        {
+          "offset": "0x699CE5",
+          "on": "4531E4",
+          "off": "4189C4",
+          "expected": "4189C4",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "头盔 倍率×2",
+      "type": "checkbox｜复选框",
+      "description": "Multiplies 头盔 gains by 2. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66F36D",
+          "on": "6BF6024189F64889FB31C901F00F48C189C6",
+          "off": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "expected": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "头盔 Multiplier x5",
+      "type": "checkbox｜复选框",
+      "description": "Multiplies 头盔 gains by 5. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66F36D",
+          "on": "6BF6054189F64889FB31C901F00F48C189C6",
+          "off": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "expected": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "头盔 倍率×10",
+      "type": "checkbox｜复选框",
+      "description": "Multiplies 头盔 gains by 10. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66F36D",
+          "on": "6BF60A4189F64889FB31C901F00F48C189C6",
+          "off": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "expected": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 All Shop Items",
+      "type": "checkbox｜复选框",
+      "description": "Makes techniques and upgrades available in the shop.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x695F3E",
+          "on": "B30190",
+          "off": "0F95C3",
+          "expected": "0F95C3",
+          "absolute": false
+        },
+        {
+          "offset": "0x696010",
+          "on": "B30190",
+          "off": "0F95C3",
+          "expected": "0F95C3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Menus & Progression]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601643",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enable Built-in Cheats",
+      "type": "checkbox｜复选框",
+      "description": "Enables developer 指令 and the cheat 保存 菜单. Return to the 主菜单.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x3880C0",
+          "on": "B00190909090",
+          "off": "8A8709050000",
+          "expected": "8A8709050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show Cheat 保存 菜单",
+      "type": "checkbox｜复选框",
+      "description": "Shows the developer 保存 list when the 主菜单 opens.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x67F6F1",
+          "on": "9090",
+          "off": "7459",
+          "expected": "7459",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Combo Debug Display",
+      "type": "checkbox｜复选框",
+      "description": "Shows 能量 gains during combat.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728AAD",
+          "on": "9090",
+          "off": "743F",
+          "expected": "743F",
+          "absolute": false
+        },
+        {
+          "offset": "0x728AC5",
+          "on": "9090",
+          "off": "7427",
+          "expected": "7427",
+          "absolute": false
+        },
+        {
+          "offset": "0x7F30BA",
+          "on": "909090909090",
+          "off": "0F84C9000000",
+          "expected": "0F84C9000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 世界地图 Destinations",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Makes visited and locked regions selectable on the 地图.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x68F443",
+          "on": "B00190",
+          "off": "0F95C0",
+          "expected": "0F95C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Allow Fast 旅行",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Allows 旅行 from a locked region when 他 conditions are met.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x682057",
+          "on": "9090",
+          "off": "74CA",
+          "expected": "74CA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Allow Menhir",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Keeps the Menhir available when the game tries to 兽皮 it.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66EDB8",
+          "on": "9090",
+          "off": "7454",
+          "expected": "7454",
+          "absolute": false
+        },
+        {
+          "offset": "0x66EE6B",
+          "on": "B00190",
+          "off": "0F95C0",
+          "expected": "0F95C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Special Moves & Menhir Powers",
+      "type": "checkbox｜复选框",
+      "description": "Enables special moves and elemental powers while active.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x671180",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x6712C0",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Player]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601778",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Restore Full 生命",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to restore all 心. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72618B",
+          "on": "909090909090",
+          "off": "0F8499000000",
+          "expected": "0F8499000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9A8870000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 生命",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to recover two 生命 得分. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72602B",
+          "on": "909090909090",
+          "off": "0F8499000000",
+          "expected": "0F8499000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E948860000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Remove 生命",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to lose two 生命 得分. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726108",
+          "on": "9090",
+          "off": "7449",
+          "expected": "7449",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E938870000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Kill Player",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to drain your remaining 生命. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72A6E8",
+          "on": "9090",
+          "off": "7449",
+          "expected": "7449",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E918CD0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Refill Potions",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to refill your potions. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726268",
+          "on": "909090909090",
+          "off": "0F84AB000000",
+          "expected": "0F84AB000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E998880000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Combo Gauge",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to fill the special 攻击 gauge. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7265C8",
+          "on": "9090",
+          "off": "7445",
+          "expected": "7445",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9F88B0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Kill All Enemies｜击杀全部敌人",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to clear nearby enemies. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726B48",
+          "on": "9090",
+          "off": "7415",
+          "expected": "7415",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E978910000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Change Difficulty",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to cycle through the difficulty levels. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726538",
+          "on": "9090",
+          "off": "746A",
+          "expected": "746A",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9688B0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "开关 Solo or 合作模式",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 开关 between solo and 合作模式. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72663C",
+          "on": "9090",
+          "off": "746F",
+          "expected": "746F",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9688C0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Refill Idefix Gauge",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to refill the Idefix gauge as Obelix. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "80BFE1220000007405E9BFACFEFFC39090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Toggle HUD",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to 兽皮 or show the main HUD. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000742A4883BFF00A0000007420488BBF380B00004885FF741431F6F6871402000010400F95C631D2E9A2DFC0FFC39090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Restore Menhir",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to bring back the Menhir in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740FBE01000000BA01000000E9AD00F5FFC39090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "设置难度 - 简单",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 开关 to 简单 difficulty. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE00000000E9C22AF5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "设置难度 - Medium",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 开关 to Medium difficulty. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE01000000E9C22AF5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "设置难度 - 困难",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 开关 to 困难 difficulty. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE02000000E9C22AF5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Helmets & Shop]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6018A3",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 1,000 Helmets",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to gain 1,000 helmets. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABEE8030000E99219F5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 10,000 Helmets",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to gain 10,000 helmets. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE10270000E99219F5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 100,000 Helmets",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to gain 100,000 helmets. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABEA0860100E99219F5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set 999,999 Helmets",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to set your 头盔 balance to 999,999. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007411C787601800003F420F0031F6E98B19F5FFC3909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Open Shop Anywhere",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to open the shop. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72673D",
+          "on": "909090909090",
+          "off": "0F8484000000",
+          "expected": "0F8484000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9588D0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Teleportation]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601956",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "传送 Forward",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 招式 forward. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726E00",
+          "on": "909090909090",
+          "off": "0F846C010000",
+          "expected": "0F846C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E918940000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "传送 to Hint",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to reach the current hint. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726BA2",
+          "on": "909090909090",
+          "off": "0F8403020000",
+          "expected": "0F8403020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9B8910000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "传送 to Collectible",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to reach the tracked collectible. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726A90",
+          "on": "9090",
+          "off": "7476",
+          "expected": "7476",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9A8900000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "传送 to Secondary Quest",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to cycle through side 任务. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "E9388E0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Story Abilities]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601E95",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Rock Menhir",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Rock Menhir in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE02000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Ice Menhir",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Ice Menhir in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE03000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 磁力 Menhir",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 磁力 Menhir in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE04000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 火 Menhir",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 火 Menhir in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE05000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix 电力 冲锋",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix 电力 冲锋 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE06000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix 核心 Enemy",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix 核心 Enemy in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE07000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Uppercut",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix Uppercut in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE08000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix 360",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix 360 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE09000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 电力 冲锋",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix 电力 冲锋 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0A000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 核心 Enemy",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix 核心 Enemy in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0B000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 摆荡",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix 摆荡 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0C000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 360",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix 360 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0D000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Special Combo Gauge",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Special Combo Gauge in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0E000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 All Menhir Powers",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 all four Menhir powers in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000742B4889FA488DBFDE170000B904000000B001F3AA4889D7BE05000000BA0100000031C96A014158E971FFF4FFC390",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 All Fighting Abilities & Menhir",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 all special moves and Menhir powers in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000742B4889FA488DBFDE170000B90D000000B001F3AA4889D7BE05000000BA0100000031C96A014158E971FFF4FFC390",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Progression]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601EF6",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Chapters｜解锁全部章节",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to open all six regions in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF3F180000B906000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Thule",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to 解锁 Thule in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF40180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Tyre",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to 解锁 Tyre in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF41180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Crete",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to 解锁 Crete in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF42180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Rome",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to 解锁 Rome in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF43180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Crete 2",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to 解锁 Crete 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF44180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Collectible Counts]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601F62",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Collectible Counts - Gaul",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to fill collectible totals for Gaul in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6B80100004881C794170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Collectible Counts - Thule",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to fill collectible totals for Thule in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6D00100004881C7A0170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Collectible Counts - Tyre",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to fill collectible totals for Tyre in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6E80100004881C7AC170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Collectible Counts - Crete",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to fill collectible totals for Crete in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6000200004881C7B8170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Collectible Counts - Rome",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to fill collectible totals for Rome in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6180200004881C7C4170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Collectible Counts - Crete 2",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to fill collectible totals for Crete 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6300200004881C7D0170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Collectible Counts - All Regions",
+      "type": "checkbox｜复选框",
+      "description": "[Experimental] Press Dash to fill collectible totals for all regions in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6B80100004881C794170000B90600000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Shop Unlocks]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601FA5",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Entire Shop",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to make every technique and upgrade available in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074224889FA488DBFEB170000B916000000B001F3AA4889D74881C717180000B114F3AAC3C390909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 All Fighting Techniques",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 all fighting techniques in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF01180000B916000000B001F3AA4889D7BE15000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Upgrades]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6022B1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 All Upgrades",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 all upgrades in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2B180000B914000000B001F3AA4889D7BE13000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "生命最大 Upgrades",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 all 生命 upgrades in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2B180000B905000000B001F3AA4889D7BE04000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "生命 Upgrade 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 生命 upgrade 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2B180000B901000000B001F3AA4889D7BE00000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "生命 Upgrade 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 生命 upgrade 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2C180000B901000000B001F3AA4889D7BE01000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "生命 Upgrade 3",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 生命 upgrade 3 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2D180000B901000000B001F3AA4889D7BE02000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "生命 Upgrade 4",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 生命 upgrade 4 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2E180000B901000000B001F3AA4889D7BE03000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "生命 Upgrade 5",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 生命 upgrade 5 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2F180000B901000000B001F3AA4889D7BE04000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 魔法 药水 Upgrades",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁全部魔法 药水 upgrades in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF30180000B905000000B001F3AA4889D7BE09000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "魔法 药水 Upgrade 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 魔法 药水 upgrade 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF30180000B901000000B001F3AA4889D7BE05000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "魔法 药水 Upgrade 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 魔法 药水 upgrade 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF31180000B901000000B001F3AA4889D7BE06000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "魔法 药水 Upgrade 3",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 魔法 药水 upgrade 3 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF32180000B901000000B001F3AA4889D7BE07000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "魔法 药水 Upgrade 4",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 魔法 药水 upgrade 4 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF33180000B901000000B001F3AA4889D7BE08000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "魔法 药水 Upgrade 5",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 魔法 药水 upgrade 5 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF34180000B901000000B001F3AA4889D7BE09000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 能量 Upgrades",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 all 能量 upgrades in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF35180000B905000000B001F3AA4889D7BE0E000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Upgrade 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 能量 upgrade 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF35180000B901000000B001F3AA4889D7BE0A000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Upgrade 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 能量 upgrade 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF36180000B901000000B001F3AA4889D7BE0B000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Upgrade 3",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 能量 upgrade 3 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF37180000B901000000B001F3AA4889D7BE0C000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Upgrade 4",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 能量 upgrade 4 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF38180000B901000000B001F3AA4889D7BE0D000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "能量 Upgrade 5",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 能量 upgrade 5 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF39180000B901000000B001F3AA4889D7BE0E000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "最大 Idefix Upgrades",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 all Idefix upgrades in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3A180000B905000000B001F3AA4889D7BE13000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Idefix upgrade 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3A180000B901000000B001F3AA4889D7BE0F000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Idefix upgrade 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3B180000B901000000B001F3AA4889D7BE10000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 3",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Idefix upgrade 3 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3C180000B901000000B001F3AA4889D7BE11000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 4",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Idefix upgrade 4 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3D180000B901000000B001F3AA4889D7BE12000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 5",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Idefix upgrade 5 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3E180000B901000000B001F3AA4889D7BE13000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Asterix Techniques]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x602455",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Combo 4",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's combo 4 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF01180000B901000000B001F3AA4889D7BE00000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Combo 5",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's combo 5 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF02180000B901000000B001F3AA4889D7BE01000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Dash",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's Dash in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF05180000B901000000B001F3AA4889D7BE04000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Uppercut 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's uppercut 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF07180000B901000000B001F3AA4889D7BE06000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Uppercut 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's uppercut 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF08180000B901000000B001F3AA4889D7BE07000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix 360 攻击 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's 360 攻击 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF09180000B901000000B001F3AA4889D7BE08000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix 360 攻击 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's 360 攻击 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0A180000B901000000B001F3AA4889D7BE09000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Grab 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's grab 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0B180000B901000000B001F3AA4889D7BE0A000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix Grab 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's grab 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0C180000B901000000B001F3AA4889D7BE0B000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix 电力 Dash 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's 电力 Dash 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0D180000B901000000B001F3AA4889D7BE0C000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Asterix 电力 Dash 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Asterix's 电力 Dash 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0E180000B901000000B001F3AA4889D7BE0D000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Obelix Techniques]-----",
+      "type": "checkbox｜复选框",
+      "description": "头球 only. No gameplay 效果.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x602477",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix Combo 4",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's combo 4 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF03180000B901000000B001F3AA4889D7BE02000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix Combo 5",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's combo 5 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF04180000B901000000B001F3AA4889D7BE03000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix Dash",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's Dash in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF06180000B901000000B001F3AA4889D7BE05000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 摆荡 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's 摆荡 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0F180000B901000000B001F3AA4889D7BE0E000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 摆荡 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's 摆荡 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF10180000B901000000B001F3AA4889D7BE0F000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 360 攻击 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's 360 攻击 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF11180000B901000000B001F3AA4889D7BE10000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 360 攻击 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's 360 攻击 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF12180000B901000000B001F3AA4889D7BE11000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix Grab 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's grab 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF13180000B901000000B001F3AA4889D7BE12000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix Grab 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's grab 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF14180000B901000000B001F3AA4889D7BE13000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 电力 Dash 等级 1",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's 电力 Dash 等级 1 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF15180000B901000000B001F3AA4889D7BE14000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "解锁 Obelix 电力 Dash 等级 2",
+      "type": "checkbox｜复选框",
+      "description": "Press Dash to 解锁 Obelix's 电力 Dash 等级 2 in this 保存. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF16180000B901000000B001F3AA4889D7BE15000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

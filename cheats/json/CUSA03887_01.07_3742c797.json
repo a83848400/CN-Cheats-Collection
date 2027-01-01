@@ -1,0 +1,1035 @@
+{
+  "name": "Broforce",
+  "id": "CUSA03887",
+  "version": "01.07",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Infinite Lives｜无限生命",
+      "type": "checkbox｜复选框",
+      "description": "Prevents losing lives and keeps 生活 count at 9.",
+      "memory": [
+        {
+          "offset": "80420650",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "8041B860",
+          "on": "B809000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "8015F9D0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "801589D0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "无敌 / 神模式 (Bros Only)",
+      "type": "checkbox｜复选框",
+      "description": "Blocks BroBase.输出 and forces player invulnerability (enemies still take 输出).",
+      "memory": [
+        {
+          "offset": "8031DB80",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "80420F40",
+          "on": "B801000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "8015F3F0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Never Game Over",
+      "type": "checkbox｜复选框",
+      "description": "Forces AreAllHerosDead and IsAnyHeroDead to return false.",
+      "memory": [
+        {
+          "offset": "801670E0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8016DB40",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Quicksand Immunity",
+      "type": "checkbox｜复选框",
+      "description": "Prevents 死亡 from quicksand.",
+      "memory": [
+        {
+          "offset": "7FF3F4F0",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Auto-Revive Always Active",
+      "type": "checkbox｜复选框",
+      "description": "Forces get_WillReviveAlready to return true.",
+      "memory": [
+        {
+          "offset": "7FF23FA0",
+          "on": "B801000000C3",
+          "off": "31C0C3909090"
+        }
+      ]
+    },
+    {
+      "name": "Always Can Spawn / 救人",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.CanSpawn and MayIRescueThisBro to return true.",
+      "memory": [
+        {
+          "offset": "80173130",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "80158D40",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Specials (99)",
+      "type": "checkbox｜复选框",
+      "description": "Prevents special 但是 consumption and keeps special count at 99.",
+      "memory": [
+        {
+          "offset": "80163F30",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "80315EB0",
+          "on": "B863000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "80315F20",
+          "on": "C3",
+          "off": "31"
+        },
+        {
+          "offset": "8031B720",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Always Allow 但是 Pickup",
+      "type": "checkbox｜复选框",
+      "description": "Forces IsAmmoFull to return false.",
+      "memory": [
+        {
+          "offset": "7FF26120",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "无限跳跃 / Air Jump",
+      "type": "checkbox｜复选框",
+      "description": "Forces CanJumpOffGround to return true.",
+      "memory": [
+        {
+          "offset": "7FF3F690",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Enable Native CheatsEnabled",
+      "type": "checkbox｜复选框",
+      "description": "Forces GameModeController.get_CheatsEnabled to return true.",
+      "memory": [
+        {
+          "offset": "802E99B0",
+          "on": "B801000000C3",
+          "off": "554889E55350"
+        }
+      ]
+    },
+    {
+      "name": "解锁 All Bros in 战役 (0 Rescues)",
+      "type": "checkbox｜复选框",
+      "description": "Sets rescues needed for next 解锁 to 0 and marks all Bros available.",
+      "memory": [
+        {
+          "offset": "80271AB0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "802736B0",
+          "on": "B801000000C3",
+          "off": "554889E54156"
+        },
+        {
+          "offset": "80272230",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Disable 极限模式 Mode",
+      "type": "checkbox｜复选框",
+      "description": "Forces GameModeController.get_IsHardcoreMode to return false.",
+      "memory": [
+        {
+          "offset": "802E3030",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Deathmatch 99 Lives",
+      "type": "checkbox｜复选框",
+      "description": "Sets Deathmatch lives to 99.",
+      "memory": [
+        {
+          "offset": "802E2E60",
+          "on": "B863000000C3",
+          "off": "554889E531FF"
+        }
+      ]
+    },
+    {
+      "name": "等级 Skip Vote Always Active",
+      "type": "checkbox｜复选框",
+      "description": "Forces HasEveryBodyVotedToSkip to return true.",
+      "memory": [
+        {
+          "offset": "802E3750",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "超级移速 (2x)",
+      "type": "checkbox｜复选框",
+      "description": "双打 Bro 移动速度 (BroBase.get_GetSpeed).",
+      "memory": [
+        {
+          "offset": "8031D2DD",
+          "on": "C5FA58C0",
+          "off": "C5FA59C1"
+        }
+      ]
+    },
+    {
+      "name": "超级跳跃 (2x)",
+      "type": "checkbox｜复选框",
+      "description": "双打 jump 原力 (get_jumpForce).",
+      "memory": [
+        {
+          "offset": "7FF25F08",
+          "on": "C5FA58C0C3",
+          "off": "C390909090"
+        }
+      ]
+    },
+    {
+      "name": "隐身模式 (Blind Enemies)",
+      "type": "checkbox｜复选框",
+      "description": "Enemies cannot see players or enter alert state.",
+      "memory": [
+        {
+          "offset": "8015DA10",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8015DAD0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8015E4E0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8015EAF0",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "8031DCA0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "8022A500",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "8022A5E0",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Auto-Bot (AI Plays For You)",
+      "type": "checkbox｜复选框",
+      "description": "Forces Player.get_UsingBotBrain = true.",
+      "memory": [
+        {
+          "offset": "8041B590",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "解锁 1 Bro Per 救人",
+      "type": "checkbox｜复选框",
+      "description": "Forces WorldMapController.GetBroUnlockFrequency = 1.",
+      "memory": [
+        {
+          "offset": "80618A70",
+          "on": "B801000000C3",
+          "off": "8D4601C39090"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Never Catch Friendly 项目符号",
+      "type": "checkbox｜复选框",
+      "description": "Forces Mook.CatchFriendlyBullets = false.",
+      "memory": [
+        {
+          "offset": "80230860",
+          "on": "31C0C3",
+          "off": "8A873D"
+        }
+      ]
+    },
+    {
+      "name": "Instant 等级 Finish",
+      "type": "checkbox｜复选框",
+      "description": "Enable to complete the current 等级 immediately (disable afterward).",
+      "memory": [
+        {
+          "offset": "802E3290",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        },
+        {
+          "offset": "802E3370",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Rambro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Rambro (1). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Brommando",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Brommando (2). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B802000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BaBroracus",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BaBroracus (3). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B803000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BrodellWalker",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BrodellWalker (4). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B804000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: 异刃",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return 异刃 (5). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B805000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: McBrover",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return McBrover (6). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B806000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Brononymous",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Brononymous (7). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B807000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Brobocop",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Brobocop (8). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B808000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroDredd",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroDredd (9). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B809000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroHard",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroHard (10). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80A000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: MadMaxBrotansky",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return MadMaxBrotansky (11). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80B000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: SnakeBroSkin",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return SnakeBroSkin (12). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80C000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Brominator",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Brominator (13). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80D000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: IndianaBrones",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return IndianaBrones (14). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80E000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: AshBrolliams",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return AshBrolliams (15). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B80F000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Nebro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Nebro (16). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B810000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BoondockBros",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BoondockBros (17). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B811000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Brochete",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Brochete (18). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B812000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BronanTheBrobarian",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BronanTheBrobarian (19). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B813000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: EllenRipbro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return EllenRipbro (20). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B814000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: CherryBroling",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return CherryBroling (21). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B815000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TimeBroVanDamme",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TimeBroVanDamme (22). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B816000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: ColJamesBroddock",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return ColJamesBroddock (23). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B817000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroniversalSoldier",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroniversalSoldier (24). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B818000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroneyRoss",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroneyRoss (25). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B819000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: LeeBroxmas",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return LeeBroxmas (26). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81A000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BronnarJensen",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BronnarJensen (27). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81B000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: HaleTheBro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return HaleTheBro (28). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81C000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TrentBroser",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TrentBroser (29). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81D000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Broc",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Broc (30). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81E000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TollBroad",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TollBroad (31). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B81F000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TheBrode",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TheBrode (32). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B820000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroMax",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroMax (33). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B821000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: DoubleBroSeven",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return DoubleBroSeven (34). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B822000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Predabro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Predabro (35). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B823000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TheBrofessional",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TheBrofessional (36). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B824000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BrondleFly",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BrondleFly (37). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B825000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroveHeart",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroveHeart (38). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B826000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TheBrocketeer",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TheBrocketeer (39). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B827000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TankBro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TankBro (40). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B828000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Broden",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Broden (41). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B829000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TheBrolander",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TheBrolander (42). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82A000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroLee",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroLee (43). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82B000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: DirtyHarry",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return DirtyHarry (44). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82C000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: CaseyBroback",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return CaseyBroback (45). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82D000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Xebro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Xebro (46). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82E000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: ScorpionBro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return ScorpionBro (47). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B82F000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Broffy",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Broffy (48). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B830000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Desperabro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Desperabro (49). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B831000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: BroGummer",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return BroGummer (50). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B832000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: ChevBrolios",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return ChevBrolios (51). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B833000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: DemolitionBro",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return DemolitionBro (52). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B834000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Final (Special)",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Final (53). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B835000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: SuicideBro (奥秘)",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return SuicideBro (54). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B836000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: Random",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return Random (55). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B837000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "原力 Bro: TankBroTank (奥秘)",
+      "type": "checkbox｜复选框",
+      "description": "Forces HeroController.GetHeroType to return TankBroTank (56). Enable only 1 at a time.",
+      "memory": [
+        {
+          "offset": "80161CD0",
+          "on": "B838000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "faahiero"
+  ]
+}

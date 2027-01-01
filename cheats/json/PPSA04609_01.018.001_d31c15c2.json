@@ -1,0 +1,243 @@
+{
+  "name": "Elden Ring｜艾尔登法环",
+  "id": "PPSA04609",
+  "version": "01.018.001",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "最大 铭文",
+      "type": "checkbox｜复选框",
+      "hint": "PS5 PPSA04609 v01.018.001 only. 读取 your character, enable, then gain a rune or make an affordable purchase. Disabling restores 普通 rune changes; it does not reset your current balance. Re-enable after launching the game, or use CheatRunner Autoload.",
+      "memory": [
+        {
+          "offset": "E87FF",
+          "on": "4889C290",
+          "off": "480F4FD0",
+          "expected": "480F4FD0",
+          "absolute": false
+        }
+      ],
+      "description": "PS5 PPSA04609 v01.018.001 only. 读取 your character, enable, then gain a rune or make an affordable purchase. Disabling restores 普通 rune changes; it does not reset your current balance. Re-enable after launching the game, or use CheatRunner Autoload."
+    },
+    {
+      "name": "Infinite HP｜无限血量",
+      "type": "checkbox｜复选框",
+      "hint": "Restores this stat to its current maximum when the 普通 stat update runs. Uses the player check verified against live player and 非玩家角色 records for this 构筑. Does not change 基地 属性 or levels.",
+      "memory": [
+        {
+          "offset": "3243500",
+          "on": "9C837F180075068B874C0100009D898748010000E911EF11FD",
+          "off": "00000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "362424",
+          "on": "E9D710EE0290",
+          "off": "898748010000",
+          "expected": "898748010000",
+          "absolute": false
+        }
+      ],
+      "description": "Restores this stat to its current maximum when the 普通 stat update runs. Uses the player check verified against live player and 非玩家角色 records for this 构筑. Does not change 基地 属性 or levels."
+    },
+    {
+      "name": "Infinite 专注值 + 体力",
+      "type": "checkbox｜复选框",
+      "hint": "Restores both 专注值 and 体力 to their current maximum when 普通 player stat updates run. Does not enable 无限血量 or change 基地 属性.",
+      "memory": [
+        {
+          "offset": "3243580",
+          "on": "9C41837E18007507418B865C0100009D41898658010000E991F611FD",
+          "off": "00000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "362C26",
+          "on": "E95509EE029090",
+          "off": "41898658010000",
+          "expected": "41898658010000",
+          "absolute": false
+        },
+        {
+          "offset": "3243600",
+          "on": "9C41837E18007507418B86680100009D41898664010000E9D2F711FD",
+          "off": "00000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "362DE7",
+          "on": "E91408EE029090",
+          "off": "41898664010000",
+          "expected": "41898664010000",
+          "absolute": false
+        }
+      ],
+      "description": "Restores both 专注值 and 体力 to their current maximum when 普通 player stat updates run. Does not enable 无限血量 or change 基地 属性."
+    },
+    {
+      "name": "One Hit Kill｜一击必杀",
+      "type": "checkbox｜复选框",
+      "hint": "Non-player 手机 loss becomes lethal. Local player is excluded. Affects friendly NPCs too; healing is unchanged. The displayed hit 数值 may differ from actual 手机 loss.",
+      "memory": [
+        {
+          "offset": "3243800",
+          "on": "480F49C18B009C837F180074074439E07D0231C09DE90AEC11FD90909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "36241E",
+          "on": "E9DD13EE0290",
+          "off": "480F49C18B00",
+          "expected": "480F49C18B00",
+          "absolute": false
+        }
+      ],
+      "description": "Non-player 手机 loss becomes lethal. Local player is excluded. Affects friendly NPCs too; healing is unchanged. The displayed hit 数值 may differ from actual 手机 loss."
+    },
+    {
+      "name": "最大 物品 堆叠 on Gain or Use",
+      "type": "checkbox｜复选框",
+      "hint": "Gain, use or 转会 an owned stackable 物品 to fill its 堆叠 to the game-calculated limit, capped at 999. Limits 0/1 retain 普通 changes. Covers 背包/存储, including 锻造石 [1] and 金色 种子. Alternative to Items Increase When Spent: enable only one quantity mode. Disable before deliberately removing a whole 堆叠.",
+      "memory": [
+        {
+          "offset": "3243900",
+          "on": "83F801760641BEE70300004439F0440F42F0E9F4B7E8FC",
+          "off": "0000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "CF104",
+          "on": "E9F74717039090",
+          "off": "4439F0440F42F0",
+          "expected": "4439F0440F42F0",
+          "absolute": false
+        }
+      ],
+      "description": "Gain, use or 转会 an owned stackable 物品 to fill its 堆叠 to the game-calculated limit, capped at 999. Limits 0/1 retain 普通 changes. Covers 背包/存储, including 锻造石 [1] and 金色 种子. Alternative to Items Increase When Spent: enable only one quantity mode. Disable before deliberately removing a whole 堆叠."
+    },
+    {
+      "name": "潜行 + 没有敌方攻击",
+      "type": "checkbox｜复选框",
+      "hint": "Combines 潜行 and 没有敌方攻击. Reduces 普通 detection and disables 普通 enemy 攻击 decisions. Enable before approaching unaware enemies. Existing aggression, attacks already in progress, and scripted/environmental 输出 may remain.",
+      "memory": [
+        {
+          "offset": "213D43",
+          "on": "80BFBA00000001",
+          "off": "80BFBA00000000",
+          "expected": "80BFBA00000000",
+          "absolute": false
+        },
+        {
+          "offset": "181B7D",
+          "on": "740F",
+          "off": "750F",
+          "expected": "750F",
+          "absolute": false
+        },
+        {
+          "offset": "2DA99C",
+          "on": "7432",
+          "off": "7532",
+          "expected": "7532",
+          "absolute": false
+        }
+      ],
+      "description": "Combines 潜行 and 没有敌方攻击. Reduces 普通 detection and disables 普通 enemy 攻击 decisions. Enable before approaching unaware enemies. Existing aggression, attacks already in progress, and scripted/environmental 输出 may remain."
+    },
+    {
+      "name": "Player Speed x2｜玩家速度×2",
+      "type": "checkbox｜复选框",
+      "hint": "Multiplies local player movement and animation 速度 by two, including attacks and rolls. World/非玩家角色 速度 is unchanged. 回合 OFF to restore 普通 速度. Mounted/灵马托雷特 behavior is not guaranteed.",
+      "memory": [
+        {
+          "offset": "3243A00",
+          "on": "C5FA5983F81500009C5052488B43084885C07410488D15DDFCDC004839107504C5FA58C05A589DE9436F0FFD90909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "33A967",
+          "on": "E99490F002909090",
+          "off": "C5FA5983F8150000",
+          "expected": "C5FA5983F8150000",
+          "absolute": false
+        }
+      ],
+      "description": "Multiplies local player movement and animation 速度 by two, including attacks and rolls. World/非玩家角色 速度 is unchanged. 回合 OFF to restore 普通 速度. Mounted/灵马托雷特 behavior is not guaranteed."
+    },
+    {
+      "name": "灵马托雷特 Double Jump Renewal",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "3ADB7D",
+          "on": "B00190909090",
+          "off": "8A8793000000",
+          "expected": "8A8793000000",
+          "absolute": false
+        },
+        {
+          "offset": "3ADBA5",
+          "on": "B001",
+          "off": "3401",
+          "expected": "3401",
+          "absolute": false
+        },
+        {
+          "offset": "3ADBA9",
+          "on": "B001",
+          "off": "31C0",
+          "expected": "31C0",
+          "absolute": false
+        },
+        {
+          "offset": "301ABF",
+          "on": "80BFD101000092",
+          "off": "80BFD101000000",
+          "expected": "80BFD101000000",
+          "absolute": false
+        }
+      ],
+      "hint": "User confirmed repeated double-jump cycles; a third consecutive airborne jump is not enabled. Also changes a shared player jump check. Fall 输出 and lethal fall boundaries remain active.",
+      "description": "User confirmed repeated double-jump cycles; a third consecutive airborne jump is not enabled. Also changes a shared player jump check. Fall 输出 and lethal fall boundaries remain active."
+    },
+    {
+      "name": "Items Increase When Spent",
+      "type": "checkbox｜复选框",
+      "hint": "For owned stackable items, spending N adds N instead of subtracting N, capped at the game limit and 999. Ordinary gains are unchanged; limits 0/1 keep 普通 behavior. Alternative to 最大 物品 堆叠 on Gain or Use: enable only one quantity mode. Does not create new 装备. Disable before selling/discarding a whole 堆叠. Live PS5 test passed: throwing one 匕首 increased 39 to 40.",
+      "description": "For owned stackable items, spending N adds N instead of subtracting N, capped at the game limit and 999. Ordinary gains are unchanged; limits 0/1 keep 普通 behavior. Alternative to 最大 物品 堆叠 on Gain or Use: enable only one quantity mode. Does not create new 装备. Disable before selling/discarding a whole 堆叠. Live PS5 test passed: throwing one 匕首 increased 39 to 40.",
+      "memory": [
+        {
+          "offset": "3243C00",
+          "absolute": false,
+          "on": "83F80176254139DE7320525189DA4489F14829CA89D94801CAB9E70300004839CA480F47D14189D6595A4439F0440F42F0E9D5B4E8FC000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "CF104",
+          "absolute": false,
+          "on": "E9F74A17039090",
+          "off": "4439F0440F42F0",
+          "expected": "4439F0440F42F0"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "RomaniEs",
+    "Hexinton / Ultimate Elden Ring table (horse-jump reference)"
+  ]
+}

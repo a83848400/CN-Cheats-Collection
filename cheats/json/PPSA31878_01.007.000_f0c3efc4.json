@@ -1,0 +1,33 @@
+{
+  "name": "Legacy of Kain: Defiance Remastered",
+  "id": "PPSA31878",
+  "version": "01.007.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "解锁 Extras (金手指菜单)",
+      "description": "Unlocks the built-in Cheats 菜单 under 选项 > Game 选项 > Cheats 菜单",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "0x7A58EC",
+          "on": "01000000",
+          "off": "00000080"
+        },
+        {
+          "offset": "0x7A58E8",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

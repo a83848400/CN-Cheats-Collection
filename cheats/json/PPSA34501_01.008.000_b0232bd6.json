@@ -1,0 +1,60 @@
+{
+  "name": "使命召唤: 黑色 Ops",
+  "id": "PPSA34501",
+  "version": "01.008.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "God Mode｜神模式",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "001E90C7",
+          "on": "909090",
+          "off": "4429F9"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo｜无限弹药",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "00060B2B",
+          "on": "909090",
+          "off": "894804"
+        }
+      ]
+    },
+    {
+      "name": "最大 得分 (999,999)",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "0162D8DC",
+          "on": "3F420F00",
+          "off": "3F420F00"
+        }
+      ]
+    },
+    {
+      "name": "得分 50,000",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "0162D8DC",
+          "on": "50C30000",
+          "off": "50C30000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "oSana"
+  ]
+}

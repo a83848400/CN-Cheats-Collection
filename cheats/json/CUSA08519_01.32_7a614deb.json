@@ -1,0 +1,151 @@
+{
+  "name": "荒野大镖客 II",
+  "id": "CUSA08519",
+  "version": "01.32",
+  "process": "eboot.bin",
+  "credits": [
+    "created by RomaniEs",
+    "LMN - original CUSA08519/CUSA03041 v1.32 health, stamina, Dead Eye and ammo patches",
+    "RomaniEs - verified packaging, filtered stackable-item preservation and cash-wallet hook"
+  ],
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "MASTER 密码 - 生命 辅助",
+      "type": "checkbox｜复选框",
+      "hint": "CUSA08519 v01.32 only (PS4 game on PS5). Required by 生命. Keep enabled while using 生命; to remove, 回合 生命 off first, refresh the player and horse HUDs, then disable this 辅助 密码.",
+      "description": "CUSA08519 v01.32 only (PS4 game on PS5). Required by 生命. Keep enabled while using 生命; to remove, 回合 生命 off first, refresh the player and horse HUDs, then disable this 辅助 密码.",
+      "memory": [
+        {
+          "offset": "7547FB0",
+          "on": "4C8B5210B904040000803D6C00000001740A48C7421800000000EB0848C7421811100000803D52000000010F85BDCEF3F85048B8409D465F0200000066C700102758E9A7CEF3F8",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "484E95",
+          "on": "E916310C0790909090",
+          "off": "4C8B5210B904040000",
+          "expected": "4C8B5210B904040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "无限生命 - Player and Horse",
+      "type": "checkbox｜复选框",
+      "hint": "Requires MASTER 密码. 回合 this option off while keeping the 辅助 密码 enabled to restore 普通 生命 flags after the player/horse HUD refreshes.",
+      "description": "Requires MASTER 密码. 回合 this option off while keeping the 辅助 密码 enabled to restore 普通 生命 flags after the player/horse HUD refreshes.",
+      "memory": [
+        {
+          "offset": "754802C",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Dead Eye｜死亡之眼无限",
+      "type": "checkbox｜复选框",
+      "hint": "Keeps the 死亡之眼 特性 from draining. Re-enable after restarting the game.",
+      "description": "Keeps the 死亡之眼 特性 from draining. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "144E285",
+          "on": "909090",
+          "off": "FF5048",
+          "expected": "FF5048",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "无限耐力 - Player and Horse",
+      "type": "checkbox｜复选框",
+      "hint": "Keeps player and horse 体力 from draining. Re-enable after restarting the game.",
+      "description": "Keeps player and horse 体力 from draining. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "100FB07",
+          "on": "909090",
+          "off": "FF5048",
+          "expected": "FF5048",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "无限弹药, 无需换弹 and Clean 武器",
+      "type": "checkbox｜复选框",
+      "hint": "Combined original patch for owned weapon ammunition, 可投掷物品, arrows, 无需换弹 and weapon cleanliness. Equip a weapon with ammunition before enabling.",
+      "description": "Combined original patch for owned weapon ammunition, 可投掷物品, arrows, 无需换弹 and weapon cleanliness. Equip a weapon with ammunition before enabling.",
+      "memory": [
+        {
+          "offset": "2BBFC03",
+          "on": "9090909090",
+          "off": "E858C50700",
+          "expected": "E858C50700",
+          "absolute": false
+        },
+        {
+          "offset": "C85EFC",
+          "on": "9090909090",
+          "off": "E8AF460000",
+          "expected": "E8AF460000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Stackable 物品数量不会减少",
+      "type": "checkbox｜复选框",
+      "hint": "Keeps existing finite stackable items when used; newly collected items can still increase. Currency, unique items with capacity one and unbounded stacks are excluded. Disable for mission 手牌-ins, selling or transferring items. Requires owned ingredients and unlocked recipes; does not spawn missing items.",
+      "description": "Keeps existing finite stackable items when used; newly collected items can still increase. Currency, unique items with capacity one and unbounded stacks are excluded. Disable for mission 手牌-ins, selling or transferring items. Requires owned ingredients and unlocked recipes; does not spawn missing items.",
+      "memory": [
+        {
+          "offset": "7548100",
+          "on": "4883F8017E1241817E4CF58C54CE74084D39EF7D034D89EF4D897E184D39EFE9969674F9",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "C917B3",
+          "on": "E948698B069090",
+          "off": "4D897E184D39EF",
+          "expected": "4D897E184D39EF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set 金钱 to $999,999.99",
+      "type": "checkbox｜复选框",
+      "hint": "剧情模式, active character only. Enable, show the 金钱 HUD or open the satchel until the amount changes, then disable before spending, saving, 加载中 or changing game state. Changes the actual cash 背包 record and its display cache. While enabled, cash queries repeat the grant. Does not revert the amount when disabled.",
+      "description": "剧情模式, active character only. Enable, show the 金钱 HUD or open the satchel until the amount changes, then disable before spending, saving, 加载中 or changing game state. Changes the actual cash 背包 record and its display cache. While enabled, cash queries repeat the grant. Does not revert the amount when disabled.",
+      "memory": [
+        {
+          "offset": "7548200",
+          "on": "9C5051525641504151415241534C8B0564D664004D85C00F84B600000041F6C0070F85AC0000004181B8881500008370407C0F859B0000004D8B88981500004D85C90F848B00000041F6C1070F85810000004183794001757A450FB759504585DB74704181FB0010000077674D8B51484D85D2745E41F6C207755831F631C9498B04CA4885C0742CA807752881784CF58C54CE751F488B50384885D27416F6C2077511817A088370407C75084885F675224889C6FFC14439D972C44885F6741348C74618FFE0F50549C78090150000FFE0F505415B415A415941585E5A59589D488B0591D56400E93B3EA4FA",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "1F8C120",
+          "on": "E9DBC05B059090",
+          "off": "488B055197C005",
+          "expected": "488B055197C005",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

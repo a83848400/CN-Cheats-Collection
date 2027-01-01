@@ -1,0 +1,605 @@
+{
+  "name": "生化危机 Outbreak File #2",
+  "id": "SLPM65692",
+  "version": "01.00",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Friendly Fire｜友军伤害",
+      "description": "Enable 友军伤害 in 离线 scenario mode. Disable 他 mode cheats first.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "8080091366",
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo｜无限弹药",
+      "description": "Unlimited ammunition. Disable 他 mode cheats first.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "8080091366",
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "友军伤害 + 无限弹药",
+      "description": "Enable both features together. Disable 他 mode cheats first.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "8080091366",
+          "on": "03",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "01. Wild Things - Hunting Rifle",
+      "description": "Very 困难 only. Use at the start with slot 2 empty and the rifle still unclaimed. Adds 2 rounds. Keep rifle in slot 2. Unequip and disable before leaving. Off clears slot 2 and empties the rifle.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF97E70",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "0D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "01. Wild Things - Hunting Rifle (Team x3)",
+      "description": "Very 困难 only, start with P1/P2 slot 2 and P3 slot 3 empty. All 3 have distinct rifles with 2 rounds each. Do not 组合 with the single rifle option. Do not 交换 or 招式 武器; unequip and disable before leaving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF97E70",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97BFA",
+          "on": "0D",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97C18",
+          "on": "02",
+          "off": "0F｜华氏零度"
+        },
+        {
+          "offset": "807FF97C1F",
+          "on": "30",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF98212",
+          "on": "0D",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98230",
+          "on": "02",
+          "off": "0A｜零A"
+        },
+        {
+          "offset": "807FF98237",
+          "on": "30",
+          "off": "2D"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "0D",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC6",
+          "on": "1D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "02. Underbelly - Magnum 左轮手枪",
+      "description": "Underbelly on Very 困难 only. Start with slot 2 empty and the empty 手枪 unclaimed. Converts it to a Magnum 左轮手枪 with 6 rounds. Keep it in slot 2. Unequip and disable before leaving. Off clears slot 2 and restores the empty 手枪.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF97FF6",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF9801B",
+          "on": "2F",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF98014",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "14",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "02. Underbelly - Magnum 左轮手枪 (Team x3)",
+      "description": "Very 困难 only, at start with all three slot 2 empty and original weapon records unclaimed. Each gets a distinct Magnum 左轮手枪 with 6 rounds. Do not 组合 with single option, 交换, or 招式 武器. Unequip and disable before leaving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF97FF6",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98014",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF9801B",
+          "on": "2F",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF97C36",
+          "on": "04",
+          "off": "02"
+        },
+        {
+          "offset": "807FF97C54",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97C5B",
+          "on": "2F",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF98302",
+          "on": "04",
+          "off": "08"
+        },
+        {
+          "offset": "807FF98320",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98327",
+          "on": "2F",
+          "off": "30"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "14",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "21",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. 闪回 - Magnum 手枪",
+      "description": "Very 困难 only. White Magnum, 不可见 in 手牌. Changes the 手枪 profile. Start with slot 2 empty before picking up 武器. Keep in slot 2. Unequip and disable before leaving. Off clears slot 2 and restores the 手枪.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "808035D546",
+          "on": "0404",
+          "off": "0101"
+        },
+        {
+          "offset": "807FF98032",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98050",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "15",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. 闪回 - Magnum 手枪 (Team x3)",
+      "description": "Very 困难 only. White Magnum, previously 不可见 in 手牌. Each gets a distinct 6-回合 weapon. Start with slot 2 empty for all three and the three source items unclaimed. Do not 组合 with single Magnum, 交换, or 招式 武器. Unequip and disable before leaving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF98032",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98050",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97BBE",
+          "on": "03",
+          "off": "01"
+        },
+        {
+          "offset": "807FF97BDC",
+          "on": "06",
+          "off": "0D"
+        },
+        {
+          "offset": "807FF97BE3",
+          "on": "2D",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF98866",
+          "on": "03",
+          "off": "01"
+        },
+        {
+          "offset": "807FF98884",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "807FF9888B",
+          "on": "2D",
+          "off": "2E"
+        },
+        {
+          "offset": "808035D546",
+          "on": "04",
+          "off": "01"
+        },
+        {
+          "offset": "808035D547",
+          "on": "04",
+          "off": "01"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "15",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "38",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. 闪回 - 榴弹发射器 (Flame)",
+      "description": "Very 困难 only. 3 Flame Rounds. Start with slot 3 empty before picking up 武器. Keep in slot 3. Unequip and disable before leaving. Off clears slot 3 and restores the original empty 手枪.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF98E7E",
+          "on": "18",
+          "off": "01"
+        },
+        {
+          "offset": "807FF98EA3",
+          "on": "30",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF98E9C",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "808007C9C6",
+          "on": "52",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "03. 闪回 - 榴弹发射器 (Flame) (Team x3)",
+      "description": "Very 困难 only, start with slot 3 empty for all three and source records unclaimed. Each gets a distinct 挑空技 with 3 Flame Rounds. May be combined with team Magnum only. Do not 组合 with single 挑空技, 交换, or 招式 武器. Unequip and disable before leaving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF98E7E",
+          "on": "18",
+          "off": "01"
+        },
+        {
+          "offset": "807FF98E9C",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF98EA3",
+          "on": "30",
+          "off": "2E"
+        },
+        {
+          "offset": "807FF9905E",
+          "on": "18",
+          "off": "0C｜0℃"
+        },
+        {
+          "offset": "807FF9907C",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF99083",
+          "on": "30",
+          "off": "2F"
+        },
+        {
+          "offset": "807FF98992",
+          "on": "18",
+          "off": "1C｜一个C"
+        },
+        {
+          "offset": "807FF989B0",
+          "on": "03",
+          "off": "04"
+        },
+        {
+          "offset": "807FF989B7",
+          "on": "30",
+          "off": "31"
+        },
+        {
+          "offset": "808007C9C6",
+          "on": "52",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC6",
+          "on": "5A",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC6",
+          "on": "3D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "04. Desperate Times - Magnum 手枪",
+      "description": "Very 困难 only. Use at the start with slot 2 empty before anyone picks up the white Magnum. Starts with 3 rounds. Keep in slot 2. Unequip and disable before leaving. Off clears slot 2.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "808007C9C5",
+          "on": "5A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "04. Desperate Times - Magnum 手枪 (Team x3)",
+      "description": "Very 困难 only, start with all three slot 2 empty and the three original weapon records unclaimed. Each gets a distinct white Magnum 手枪 with 3 rounds. Do not 组合 with the single option, 交换, or 招式 武器. Unequip and disable before leaving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF97CEA",
+          "on": "03",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97D08",
+          "on": "03",
+          "off": "0F｜华氏零度"
+        },
+        {
+          "offset": "807FF97D0F",
+          "on": "2E",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF98ABE",
+          "on": "03",
+          "off": "05"
+        },
+        {
+          "offset": "807FF98ADC",
+          "on": "03",
+          "off": "0D"
+        },
+        {
+          "offset": "807FF98AE3",
+          "on": "2E",
+          "off": "2F"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "5A",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "07",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "42",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. 末地 of the Road - Magnum 左轮手枪",
+      "description": "Very 困难 only. Start with slot 2 empty before anyone picks up the Magnum 左轮手枪. Starts with 2 rounds. Keep in slot 2. Unequip and disable before leaving. Off clears slot 2.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "808007C9C5",
+          "on": "72",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. 末地 of the Road - Magnum 左轮手枪 (Team x3)",
+      "description": "Very 困难 only. Start with all three slot 2 empty and original source weapon records unclaimed. Each gets a distinct Magnum 左轮手枪 with 2 rounds. Do not 组合 with the single option, 交换, or 招式 武器. Unequip and disable before leaving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF97CAE",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97CCC",
+          "on": "02",
+          "off": "00"
+        },
+        {
+          "offset": "807FF97CD3",
+          "on": "2E",
+          "off": "2D"
+        },
+        {
+          "offset": "807FF99B26",
+          "on": "04",
+          "off": "00"
+        },
+        {
+          "offset": "807FF99B44",
+          "on": "02",
+          "off": "0F｜华氏零度"
+        },
+        {
+          "offset": "807FF99B4B",
+          "on": "2E",
+          "off": "2D"
+        },
+        {
+          "offset": "808007C9C5",
+          "on": "72",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC5",
+          "on": "06",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC5",
+          "on": "88",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. 末地 of the Road - 火箭发射器",
+      "description": "Very 困难 only. Start with slot 3 empty before anyone picks up the 火箭发射器. Starts with 1 rocket. Keep in slot 3. Unequip and disable before leaving. Off clears slot 3.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "808007C9C6",
+          "on": "75",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "05. 末地 of the Road - 火箭发射器 (Team x3)",
+      "description": "Very 困难 only. Start with all three slot 3 empty and the three original records unclaimed. Each gets a distinct 火箭发射器 with 1 rocket. May be combined with team Magnum. Do not 组合 with single rocket option, 交换, or 招式 武器. Unequip and disable before leaving.",
+      "type": "checkbox｜复选框",
+      "memory": [
+        {
+          "offset": "807FF983B6",
+          "on": "14",
+          "off": "17"
+        },
+        {
+          "offset": "807FF983D4",
+          "on": "01",
+          "off": "00"
+        },
+        {
+          "offset": "807FF983DB",
+          "on": "32",
+          "off": "33"
+        },
+        {
+          "offset": "807FF999BE",
+          "on": "14",
+          "off": "0B｜零黑"
+        },
+        {
+          "offset": "807FF999DC",
+          "on": "01",
+          "off": "07"
+        },
+        {
+          "offset": "807FF999E3",
+          "on": "32",
+          "off": "30"
+        },
+        {
+          "offset": "808007C9C6",
+          "on": "75",
+          "off": "00"
+        },
+        {
+          "offset": "808007DAC6",
+          "on": "24",
+          "off": "00"
+        },
+        {
+          "offset": "808007EBC6",
+          "on": "82",
+          "off": "00"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Hassan-605"
+  ]
+}

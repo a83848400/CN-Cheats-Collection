@@ -1,0 +1,52 @@
+{
+  "name": "Marvel Cosmic 入侵",
+  "id": "CUSA54308",
+  "version": "01.07",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "————翻译：B站谢锡榆————",
+      "type": "checkbox",
+      "memory": []
+    },
+    {
+      "name": "Unlimited 生命",
+      "type": "checkbox｜复选框",
+      "description": "",
+      "memory": [
+        {
+          "offset": "D66A82",
+          "on": "41895610",
+          "off": "41894610"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited 棍势",
+      "type": "checkbox｜复选框",
+      "description": "",
+      "memory": [
+        {
+          "offset": "BCE197",
+          "on": "895318",
+          "off": "894318"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited 但是",
+      "type": "checkbox｜复选框",
+      "description": "",
+      "memory": [
+        {
+          "offset": "D279EC",
+          "on": "90909090",
+          "off": "4189461C"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}
